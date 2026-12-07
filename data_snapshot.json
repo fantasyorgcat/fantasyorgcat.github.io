@@ -15,30 +15,30 @@
       "anomalous": 0,
       "usable": 1230
     },
-    "ESPN boxscore 401909091": {
-      "records": 26,
+    "ESPN boxscore 401909089": {
+      "records": 19,
       "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909088": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
+      "usable": 19
     },
     "ESPN boxscore 401909090": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
     },
-    "ESPN boxscore 401909089": {
-      "records": 19,
+    "ESPN boxscore 401909091": {
+      "records": 26,
       "anomalous": 0,
-      "usable": 19
+      "usable": 26
     },
     "ESPN boxscore 401909834": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
+    },
+    "ESPN boxscore 401909088": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
     },
     "ESPN boxscore 401909835": {
       "records": 21,
@@ -55,30 +55,35 @@
       "anomalous": 0,
       "usable": 27
     },
-    "ESPN boxscore 401909839": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
     "ESPN boxscore 401909838": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
+    },
+    "ESPN boxscore 401909839": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
     },
     "ESPN boxscore 401909841": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
     },
+    "ESPN boxscore 401909840": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
+    },
     "ESPN boxscore 401909842": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909840": {
-      "records": 24,
+    "ESPN boxscore 401909093": {
+      "records": 19,
       "anomalous": 0,
-      "usable": 24
+      "usable": 19
     },
     "ESPN boxscore 401909094": {
       "records": 26,
@@ -90,10 +95,10 @@
       "anomalous": 0,
       "usable": 23
     },
-    "ESPN boxscore 401909093": {
-      "records": 19,
+    "ESPN boxscore 401909843": {
+      "records": 26,
       "anomalous": 0,
-      "usable": 19
+      "usable": 26
     },
     "ESPN boxscore 401909096": {
       "records": 19,
@@ -105,12 +110,7 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401909843": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909844": {
+    "ESPN boxscore 401909845": {
       "records": 26,
       "anomalous": 0,
       "usable": 26
@@ -120,35 +120,40 @@
       "anomalous": 0,
       "usable": 28
     },
-    "ESPN boxscore 401909848": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401909847": {
+    "ESPN boxscore 401909844": {
       "records": 26,
       "anomalous": 0,
       "usable": 26
-    },
-    "ESPN boxscore 401909845": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909852": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
     },
     "ESPN boxscore 401909849": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
+    "ESPN boxscore 401909847": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
+    "ESPN boxscore 401909850": {
+      "records": 23,
+      "anomalous": 0,
+      "usable": 23
+    },
+    "ESPN boxscore 401909848": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
     "ESPN boxscore 401909851": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
+    },
+    "ESPN boxscore 401909852": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
     },
     "ESPN boxscore 401909853": {
       "records": 20,
@@ -160,20 +165,15 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909850": {
-      "records": 23,
+    "ESPN boxscore 401909856": {
+      "records": 20,
       "anomalous": 0,
-      "usable": 23
+      "usable": 20
     },
     "ESPN boxscore 401909855": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
-    },
-    "ESPN boxscore 401909856": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
     },
     "ESPN boxscore 401909857": {
       "records": 20,
@@ -185,11 +185,6 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401909859": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401909860": {
       "records": 21,
       "anomalous": 0,
@@ -200,25 +195,30 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909862": {
-      "records": 26,
+    "ESPN boxscore 401909859": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 26
+      "usable": 21
     },
     "ESPN boxscore 401909863": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909865": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
-    },
     "ESPN boxscore 401909864": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
+    },
+    "ESPN boxscore 401909862": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
+    "ESPN boxscore 401909865": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
     },
     "ESPN boxscore 401909867": {
       "records": 21,
@@ -230,17 +230,12 @@
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909869": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
     "ESPN boxscore 401909868": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909871": {
+    "ESPN boxscore 401909869": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
@@ -260,6 +255,16 @@
       "anomalous": 0,
       "usable": 25
     },
+    "ESPN boxscore 401909871": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401909877": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
     "ESPN boxscore 401909876": {
       "records": 28,
       "anomalous": 0,
@@ -270,10 +275,15 @@
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909877": {
-      "records": 22,
+    "ESPN boxscore 401909879": {
+      "records": 24,
       "anomalous": 0,
-      "usable": 22
+      "usable": 24
+    },
+    "ESPN boxscore 401909880": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
     },
     "ESPN boxscore 401909873": {
       "records": 24,
@@ -285,40 +295,30 @@
       "anomalous": 0,
       "usable": 28
     },
-    "ESPN boxscore 401909880": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401909879": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401909881": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
     "ESPN boxscore 401909882": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
-    },
-    "ESPN boxscore 401909884": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
     },
     "ESPN boxscore 401909883": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
+    "ESPN boxscore 401909881": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
     "ESPN boxscore 401909885": {
       "records": 25,
       "anomalous": 0,
       "usable": 25
+    },
+    "ESPN boxscore 401909884": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
     },
     "ESPN boxscore 401909886": {
       "records": 20,
@@ -350,40 +350,30 @@
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909892": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401909893": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909894": {
-      "records": 19,
+    "ESPN boxscore 401909892": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 19
+      "usable": 21
+    },
+    "ESPN boxscore 401909277": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909895": {
       "records": 28,
       "anomalous": 0,
       "usable": 28
     },
-    "ESPN boxscore 401909279": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
     "ESPN boxscore 401909278": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
-    },
-    "ESPN boxscore 401909277": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
     },
     "ESPN boxscore 401909280": {
       "records": 19,
@@ -395,15 +385,20 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909282": {
-      "records": 25,
+    "ESPN boxscore 401909279": {
+      "records": 26,
       "anomalous": 0,
-      "usable": 25
+      "usable": 26
     },
     "ESPN boxscore 401909283": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
+    },
+    "ESPN boxscore 401909282": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909284": {
       "records": 26,
@@ -415,15 +410,15 @@
       "anomalous": 0,
       "usable": 26
     },
-    "ESPN boxscore 401909286": {
+    "ESPN boxscore 401909894": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909896": {
-      "records": 25,
+    "ESPN boxscore 401909286": {
+      "records": 19,
       "anomalous": 0,
-      "usable": 25
+      "usable": 19
     },
     "ESPN boxscore 401909897": {
       "records": 20,
@@ -435,7 +430,7 @@
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909900": {
+    "ESPN boxscore 401909896": {
       "records": 25,
       "anomalous": 0,
       "usable": 25
@@ -445,30 +440,25 @@
       "anomalous": 0,
       "usable": 26
     },
-    "ESPN boxscore 401909902": {
-      "records": 23,
-      "anomalous": 0,
-      "usable": 23
-    },
     "ESPN boxscore 401909901": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
+    },
+    "ESPN boxscore 401909900": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909903": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909905": {
-      "records": 26,
+    "ESPN boxscore 401909902": {
+      "records": 23,
       "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909906": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
+      "usable": 23
     },
     "ESPN boxscore 401909904": {
       "records": 20,
@@ -480,12 +470,22 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909910": {
-      "records": 22,
+    "ESPN boxscore 401909906": {
+      "records": 24,
       "anomalous": 0,
-      "usable": 22
+      "usable": 24
     },
     "ESPN boxscore 401909908": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
+    "ESPN boxscore 401909909": {
+      "records": 16,
+      "anomalous": 0,
+      "usable": 16
+    },
+    "ESPN boxscore 401909905": {
       "records": 26,
       "anomalous": 0,
       "usable": 26
@@ -495,20 +495,10 @@
       "anomalous": 0,
       "usable": 18
     },
-    "ESPN boxscore 401909909": {
-      "records": 16,
+    "ESPN boxscore 401909910": {
+      "records": 22,
       "anomalous": 0,
-      "usable": 16
-    },
-    "ESPN boxscore 401909915": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401909914": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
+      "usable": 22
     },
     "ESPN boxscore 401909912": {
       "records": 27,
@@ -520,6 +510,11 @@
       "anomalous": 0,
       "usable": 23
     },
+    "ESPN boxscore 401909914": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
     "ESPN boxscore 401909917": {
       "records": 25,
       "anomalous": 0,
@@ -530,7 +525,17 @@
       "anomalous": 0,
       "usable": 27
     },
+    "ESPN boxscore 401909915": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
     "ESPN boxscore 401909918": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401909920": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -539,11 +544,6 @@
       "records": 21,
       "anomalous": 0,
       "usable": 21
-    },
-    "ESPN boxscore 401909920": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
     },
     "ESPN boxscore 401909921": {
       "records": 27,
@@ -565,40 +565,35 @@
       "anomalous": 0,
       "usable": 23
     },
-    "ESPN boxscore 401909924": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
-    },
     "ESPN boxscore 401909926": {
       "records": 29,
       "anomalous": 0,
       "usable": 29
-    },
-    "ESPN boxscore 401909928": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
     },
     "ESPN boxscore 401909927": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
+    "ESPN boxscore 401909924": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
+    "ESPN boxscore 401909928": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401909930": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
     "ESPN boxscore 401909929": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
-    },
-    "ESPN boxscore 401909931": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909933": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
     },
     "ESPN boxscore 401909932": {
       "records": 26,
@@ -610,7 +605,7 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401909930": {
+    "ESPN boxscore 401909933": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
@@ -625,22 +620,22 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401909287": {
-      "records": 18,
-      "anomalous": 0,
-      "usable": 18
-    },
     "ESPN boxscore 401909937": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
     },
-    "ESPN boxscore 401909288": {
+    "ESPN boxscore 401909287": {
+      "records": 18,
+      "anomalous": 0,
+      "usable": 18
+    },
+    "ESPN boxscore 401909289": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909289": {
+    "ESPN boxscore 401909288": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
@@ -650,7 +645,7 @@
       "anomalous": 0,
       "usable": 26
     },
-    "ESPN boxscore 401909291": {
+    "ESPN boxscore 401909931": {
       "records": 26,
       "anomalous": 0,
       "usable": 26
@@ -660,60 +655,65 @@
       "anomalous": 0,
       "usable": 20
     },
+    "ESPN boxscore 401909291": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
     "ESPN boxscore 401909293": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
-    },
-    "ESPN boxscore 401909938": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401909295": {
-      "records": 23,
-      "anomalous": 0,
-      "usable": 23
     },
     "ESPN boxscore 401909294": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
+    "ESPN boxscore 401909295": {
+      "records": 23,
+      "anomalous": 0,
+      "usable": 23
+    },
     "ESPN boxscore 401909939": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
-    },
-    "ESPN boxscore 401909940": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401909942": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
     },
     "ESPN boxscore 401909941": {
       "records": 23,
       "anomalous": 0,
       "usable": 23
     },
-    "ESPN boxscore 401909943": {
-      "records": 19,
+    "ESPN boxscore 401909938": {
+      "records": 24,
       "anomalous": 0,
-      "usable": 19
+      "usable": 24
+    },
+    "ESPN boxscore 401909940": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
     },
     "ESPN boxscore 401909945": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909946": {
+    "ESPN boxscore 401909943": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
+    },
+    "ESPN boxscore 401909942": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
+    "ESPN boxscore 401909947": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909944": {
       "records": 24,
@@ -725,15 +725,15 @@
       "anomalous": 0,
       "usable": 27
     },
-    "ESPN boxscore 401909947": {
+    "ESPN boxscore 401909946": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401909949": {
       "records": 25,
       "anomalous": 0,
       "usable": 25
-    },
-    "ESPN boxscore 401909950": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
     },
     "ESPN boxscore 401909951": {
       "records": 20,
@@ -745,27 +745,67 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909953": {
-      "records": 22,
+    "ESPN boxscore 401909950": {
+      "records": 26,
       "anomalous": 0,
-      "usable": 22
-    },
-    "ESPN boxscore 401909949": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401909955": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
+      "usable": 26
     },
     "ESPN boxscore 401909954": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
+    "ESPN boxscore 401909953": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
     "ESPN boxscore 401909956": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401909957": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
+    },
+    "ESPN boxscore 401909955": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
+    },
+    "ESPN boxscore 401909958": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
+    "ESPN boxscore 401909962": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
+    },
+    "ESPN boxscore 401909960": {
+      "records": 27,
+      "anomalous": 0,
+      "usable": 27
+    },
+    "ESPN boxscore 401909961": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
+    },
+    "ESPN boxscore 401909965": {
+      "records": 23,
+      "anomalous": 0,
+      "usable": 23
+    },
+    "ESPN boxscore 401909964": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401909963": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
@@ -775,55 +815,20 @@
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909957": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401909960": {
-      "records": 27,
-      "anomalous": 0,
-      "usable": 27
-    },
-    "ESPN boxscore 401909958": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
-    "ESPN boxscore 401909961": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401909962": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401909963": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401909964": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401909967": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
+    "ESPN boxscore 401909969": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
+    },
     "ESPN boxscore 401909966": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
-    },
-    "ESPN boxscore 401909965": {
-      "records": 23,
-      "anomalous": 0,
-      "usable": 23
     },
     "ESPN boxscore 401909968": {
       "records": 20,
@@ -840,11 +845,6 @@
       "anomalous": 0,
       "usable": 28
     },
-    "ESPN boxscore 401909969": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
     "ESPN boxscore 401909972": {
       "records": 25,
       "anomalous": 0,
@@ -860,45 +860,50 @@
       "anomalous": 0,
       "usable": 26
     },
-    "ESPN boxscore 401909975": {
-      "records": 18,
+    "ESPN boxscore 401909976": {
+      "records": 24,
       "anomalous": 0,
-      "usable": 18
+      "usable": 24
     },
     "ESPN boxscore 401909977": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909978": {
-      "records": 27,
+    "ESPN boxscore 401909975": {
+      "records": 18,
       "anomalous": 0,
-      "usable": 27
-    },
-    "ESPN boxscore 401909976": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401909297": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
+      "usable": 18
     },
     "ESPN boxscore 401909979": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909298": {
-      "records": 20,
+    "ESPN boxscore 401909978": {
+      "records": 27,
       "anomalous": 0,
-      "usable": 20
+      "usable": 27
     },
     "ESPN boxscore 401909296": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
+    },
+    "ESPN boxscore 401909297": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401909298": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401909300": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909299": {
       "records": 19,
@@ -915,17 +920,17 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909300": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401909304": {
+    "ESPN boxscore 401909303": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909303": {
+    "ESPN boxscore 401909980": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401909304": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -934,6 +939,11 @@
       "records": 18,
       "anomalous": 0,
       "usable": 18
+    },
+    "ESPN boxscore 401909982": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909983": {
       "records": 25,
@@ -945,45 +955,45 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909982": {
-      "records": 25,
+    "ESPN boxscore 401909986": {
+      "records": 20,
       "anomalous": 0,
-      "usable": 25
+      "usable": 20
     },
     "ESPN boxscore 401909985": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
     },
-    "ESPN boxscore 401909980": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
-    "ESPN boxscore 401909986": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401909989": {
-      "records": 26,
-      "anomalous": 0,
-      "usable": 26
-    },
     "ESPN boxscore 401909987": {
       "records": 23,
       "anomalous": 0,
       "usable": 23
+    },
+    "ESPN boxscore 401909988": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
     },
     "ESPN boxscore 401909991": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
+    "ESPN boxscore 401909989": {
+      "records": 26,
+      "anomalous": 0,
+      "usable": 26
+    },
     "ESPN boxscore 401909990": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
+    },
+    "ESPN boxscore 401909992": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
     },
     "ESPN boxscore 401909993": {
       "records": 22,
@@ -994,16 +1004,6 @@
       "records": 20,
       "anomalous": 0,
       "usable": 20
-    },
-    "ESPN boxscore 401909992": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401909988": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
     },
     "ESPN boxscore 401909996": {
       "records": 26,
@@ -1025,6 +1025,11 @@
       "anomalous": 0,
       "usable": 23
     },
+    "ESPN boxscore 401910001": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
     "ESPN boxscore 401909999": {
       "records": 25,
       "anomalous": 0,
@@ -1035,17 +1040,7 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401910002": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401910003": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
-    "ESPN boxscore 401910004": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
@@ -1055,25 +1050,20 @@
       "anomalous": 0,
       "usable": 22
     },
-    "ESPN boxscore 401910001": {
-      "records": 22,
+    "ESPN boxscore 401910002": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 22
+      "usable": 21
+    },
+    "ESPN boxscore 401910004": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
     },
     "ESPN boxscore 401910006": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
-    },
-    "ESPN boxscore 401910008": {
-      "records": 27,
-      "anomalous": 0,
-      "usable": 27
-    },
-    "ESPN boxscore 401910010": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
     },
     "ESPN boxscore 401910007": {
       "records": 22,
@@ -1085,30 +1075,45 @@
       "anomalous": 0,
       "usable": 24
     },
+    "ESPN boxscore 401910010": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
     "ESPN boxscore 401910011": {
       "records": 26,
       "anomalous": 0,
       "usable": 26
-    },
-    "ESPN boxscore 401910013": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
     },
     "ESPN boxscore 401910012": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401910014": {
+    "ESPN boxscore 401910013": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
+    },
+    "ESPN boxscore 401910008": {
+      "records": 27,
+      "anomalous": 0,
+      "usable": 27
     },
     "ESPN boxscore 401910015": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
+    },
+    "ESPN boxscore 401910014": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401910016": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401910017": {
       "records": 25,
@@ -1120,25 +1125,20 @@
       "anomalous": 0,
       "usable": 26
     },
-    "ESPN boxscore 401910019": {
-      "records": 25,
+    "ESPN boxscore 401910020": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401910016": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
+      "usable": 21
     },
     "ESPN boxscore 401910021": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910020": {
-      "records": 21,
+    "ESPN boxscore 401910019": {
+      "records": 25,
       "anomalous": 0,
-      "usable": 21
+      "usable": 25
     },
     "ESPN boxscore 401910022": {
       "records": 24,
@@ -1155,6 +1155,11 @@
       "anomalous": 0,
       "usable": 19
     },
+    "ESPN boxscore 401909308": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
     "ESPN boxscore 401909307": {
       "records": 23,
       "anomalous": 0,
@@ -1165,27 +1170,7 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909308": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
-    "ESPN boxscore 401909310": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401909313": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
     "ESPN boxscore 401909312": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401910023": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -1195,10 +1180,20 @@
       "anomalous": 0,
       "usable": 20
     },
+    "ESPN boxscore 401909313": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
     "ESPN boxscore 401910024": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
+    },
+    "ESPN boxscore 401910023": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
     },
     "ESPN boxscore 401910025": {
       "records": 23,
@@ -1215,10 +1210,10 @@
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910029": {
-      "records": 18,
+    "ESPN boxscore 401909310": {
+      "records": 20,
       "anomalous": 0,
-      "usable": 18
+      "usable": 20
     },
     "ESPN boxscore 401910027": {
       "records": 21,
@@ -1235,17 +1230,17 @@
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910033": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
-    },
     "ESPN boxscore 401910032": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401910036": {
+    "ESPN boxscore 401910029": {
+      "records": 18,
+      "anomalous": 0,
+      "usable": 18
+    },
+    "ESPN boxscore 401910033": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
@@ -1254,6 +1249,16 @@
       "records": 22,
       "anomalous": 0,
       "usable": 22
+    },
+    "ESPN boxscore 401910036": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
+    "ESPN boxscore 401910037": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401910039": {
       "records": 22,
@@ -1265,10 +1270,10 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401910041": {
-      "records": 22,
+    "ESPN boxscore 401910035": {
+      "records": 23,
       "anomalous": 0,
-      "usable": 22
+      "usable": 23
     },
     "ESPN boxscore 401910040": {
       "records": 25,
@@ -1280,40 +1285,30 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401910037": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401910035": {
+    "ESPN boxscore 401910044": {
       "records": 23,
       "anomalous": 0,
       "usable": 23
+    },
+    "ESPN boxscore 401910041": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
     },
     "ESPN boxscore 401910043": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
     },
-    "ESPN boxscore 401909314": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401910045": {
       "records": 25,
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401910044": {
-      "records": 23,
+    "ESPN boxscore 401909314": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 23
-    },
-    "ESPN boxscore 401909318": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
+      "usable": 21
     },
     "ESPN boxscore 401909317": {
       "records": 20,
@@ -1335,17 +1330,27 @@
       "anomalous": 0,
       "usable": 18
     },
+    "ESPN boxscore 401909319": {
+      "records": 22,
+      "anomalous": 0,
+      "usable": 22
+    },
+    "ESPN boxscore 401909318": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
     "ESPN boxscore 401909321": {
       "records": 27,
       "anomalous": 0,
       "usable": 27
     },
-    "ESPN boxscore 401909322": {
-      "records": 22,
+    "ESPN boxscore 401909323": {
+      "records": 21,
       "anomalous": 0,
-      "usable": 22
+      "usable": 21
     },
-    "ESPN boxscore 401909319": {
+    "ESPN boxscore 401909322": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
@@ -1355,27 +1360,27 @@
       "anomalous": 0,
       "usable": 22
     },
+    "ESPN boxscore 401909325": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
     "ESPN boxscore 401909326": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401909323": {
-      "records": 21,
+    "ESPN boxscore 401909327": {
+      "records": 22,
       "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401909325": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
+      "usable": 22
     },
     "ESPN boxscore 401909328": {
       "records": 24,
       "anomalous": 0,
       "usable": 24
     },
-    "ESPN boxscore 401909327": {
+    "ESPN boxscore 401909329": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
@@ -1385,25 +1390,15 @@
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401909329": {
-      "records": 22,
-      "anomalous": 0,
-      "usable": 22
-    },
-    "ESPN boxscore 401909331": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
     "ESPN boxscore 401909332": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909334": {
-      "records": 21,
+    "ESPN boxscore 401909331": {
+      "records": 20,
       "anomalous": 0,
-      "usable": 21
+      "usable": 20
     },
     "ESPN boxscore 401909333": {
       "records": 20,
@@ -1415,22 +1410,42 @@
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401909336": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
     "ESPN boxscore 401910046": {
       "records": 23,
       "anomalous": 0,
       "usable": 23
+    },
+    "ESPN boxscore 401909334": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401909336": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
     },
     "ESPN boxscore 401910047": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
+    "ESPN boxscore 401910051": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401910052": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
+    },
     "ESPN boxscore 401910048": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401910049": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -1440,32 +1455,12 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401910052": {
-      "records": 24,
-      "anomalous": 0,
-      "usable": 24
-    },
-    "ESPN boxscore 401910051": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401910049": {
+    "ESPN boxscore 401910053": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
     "ESPN boxscore 401910054": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401910056": {
-      "records": 23,
-      "anomalous": 0,
-      "usable": 23
-    },
-    "ESPN boxscore 401910053": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -1480,6 +1475,11 @@
       "anomalous": 0,
       "usable": 21
     },
+    "ESPN boxscore 401910056": {
+      "records": 23,
+      "anomalous": 0,
+      "usable": 23
+    },
     "ESPN boxscore 401910058": {
       "records": 20,
       "anomalous": 0,
@@ -1490,17 +1490,12 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401910060": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
     "ESPN boxscore 401910061": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
     },
-    "ESPN boxscore 401910063": {
+    "ESPN boxscore 401910060": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
@@ -1520,12 +1515,27 @@
       "anomalous": 0,
       "usable": 19
     },
+    "ESPN boxscore 401910063": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401910066": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
     "ESPN boxscore 401910067": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401910066": {
+    "ESPN boxscore 401910069": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401910071": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
@@ -1534,11 +1544,6 @@
       "records": 20,
       "anomalous": 0,
       "usable": 20
-    },
-    "ESPN boxscore 401910069": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
     },
     "ESPN boxscore 401910070": {
       "records": 19,
@@ -1550,62 +1555,52 @@
       "anomalous": 0,
       "usable": 18
     },
-    "ESPN boxscore 401910075": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
     "ESPN boxscore 401910074": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910077": {
-      "records": 23,
+    "ESPN boxscore 401910073": {
+      "records": 20,
       "anomalous": 0,
-      "usable": 23
+      "usable": 20
     },
-    "ESPN boxscore 401910071": {
+    "ESPN boxscore 401910075": {
       "records": 21,
       "anomalous": 0,
       "usable": 21
-    },
-    "ESPN boxscore 401910076": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401910080": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
     },
     "ESPN boxscore 401910078": {
       "records": 22,
       "anomalous": 0,
       "usable": 22
     },
+    "ESPN boxscore 401910077": {
+      "records": 23,
+      "anomalous": 0,
+      "usable": 23
+    },
+    "ESPN boxscore 401910076": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
     "ESPN boxscore 401910079": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910082": {
-      "records": 20,
-      "anomalous": 0,
-      "usable": 20
-    },
-    "ESPN boxscore 401910083": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401910084": {
+    "ESPN boxscore 401910080": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
-    "ESPN boxscore 401910085": {
+    "ESPN boxscore 401910081": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401910082": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
@@ -1615,35 +1610,55 @@
       "anomalous": 0,
       "usable": 21
     },
-    "ESPN boxscore 401910087": {
-      "records": 25,
-      "anomalous": 0,
-      "usable": 25
-    },
-    "ESPN boxscore 401910086": {
-      "records": 21,
-      "anomalous": 0,
-      "usable": 21
-    },
-    "ESPN boxscore 401910081": {
+    "ESPN boxscore 401910085": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
-    "ESPN boxscore 401910089": {
+    "ESPN boxscore 401910084": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
+    },
+    "ESPN boxscore 401910083": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
     },
     "ESPN boxscore 401909450": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
     },
+    "ESPN boxscore 401910087": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
+    },
+    "ESPN boxscore 401910089": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401910086": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
     "ESPN boxscore 401909451": {
       "records": 19,
       "anomalous": 0,
       "usable": 19
+    },
+    "ESPN boxscore 401937096": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
+    },
+    "ESPN boxscore 401937097": {
+      "records": 24,
+      "anomalous": 0,
+      "usable": 24
     },
     "ESPN boxscore 401909452": {
       "records": 24,
@@ -1655,30 +1670,55 @@
       "anomalous": 0,
       "usable": 25
     },
-    "ESPN boxscore 401910073": {
+    "ESPN boxscore 401937100": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "ESPN boxscore 401937099": {
+      "records": 20,
+      "anomalous": 0,
+      "usable": 20
+    },
+    "ESPN boxscore 401937098": {
+      "records": 25,
+      "anomalous": 0,
+      "usable": 25
+    },
+    "ESPN boxscore 401937102": {
+      "records": 21,
+      "anomalous": 0,
+      "usable": 21
+    },
+    "ESPN boxscore 401937101": {
       "records": 20,
       "anomalous": 0,
       "usable": 20
     },
     "ESPN summaries": {
-      "records": 329,
+      "records": 336,
       "anomalous": 0,
-      "usable": 329
+      "usable": 336
     },
     "ESPN player appearances": {
-      "records": 7272,
+      "records": 7426,
       "anomalous": 0,
-      "usable": 7272
+      "usable": 7426
     },
     "recent player logs": {
-      "records": 490,
+      "records": 491,
       "anomalous": 0,
-      "usable": 490
+      "usable": 491
     },
     "league statistics": {
       "records": 578,
       "anomalous": 0,
       "usable": 578
+    },
+    "roster 1": {
+      "records": 18,
+      "anomalous": 0,
+      "usable": 18
     },
     "roster 30": {
       "records": 18,
@@ -1690,27 +1730,7 @@
       "anomalous": 0,
       "usable": 17
     },
-    "roster 1": {
-      "records": 18,
-      "anomalous": 0,
-      "usable": 18
-    },
-    "roster 17": {
-      "records": 18,
-      "anomalous": 0,
-      "usable": 18
-    },
     "roster 4": {
-      "records": 18,
-      "anomalous": 0,
-      "usable": 18
-    },
-    "roster 7": {
-      "records": 17,
-      "anomalous": 0,
-      "usable": 17
-    },
-    "roster 6": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
@@ -1720,22 +1740,17 @@
       "anomalous": 0,
       "usable": 18
     },
-    "roster 8": {
+    "roster 17": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
     },
-    "roster 11": {
-      "records": 17,
+    "roster 6": {
+      "records": 18,
       "anomalous": 0,
-      "usable": 17
+      "usable": 18
     },
-    "roster 12": {
-      "records": 19,
-      "anomalous": 0,
-      "usable": 19
-    },
-    "roster 10": {
+    "roster 7": {
       "records": 17,
       "anomalous": 0,
       "usable": 17
@@ -1745,12 +1760,37 @@
       "anomalous": 0,
       "usable": 18
     },
+    "roster 10": {
+      "records": 17,
+      "anomalous": 0,
+      "usable": 17
+    },
+    "roster 11": {
+      "records": 17,
+      "anomalous": 0,
+      "usable": 17
+    },
+    "roster 8": {
+      "records": 18,
+      "anomalous": 0,
+      "usable": 18
+    },
+    "roster 12": {
+      "records": 19,
+      "anomalous": 0,
+      "usable": 19
+    },
+    "roster 14": {
+      "records": 17,
+      "anomalous": 0,
+      "usable": 17
+    },
     "roster 15": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
     },
-    "roster 14": {
+    "roster 16": {
       "records": 17,
       "anomalous": 0,
       "usable": 17
@@ -1765,30 +1805,35 @@
       "anomalous": 0,
       "usable": 18
     },
-    "roster 16": {
-      "records": 17,
+    "roster 29": {
+      "records": 19,
       "anomalous": 0,
-      "usable": 17
-    },
-    "roster 18": {
-      "records": 17,
-      "anomalous": 0,
-      "usable": 17
+      "usable": 19
     },
     "roster 25": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
     },
-    "roster 29": {
-      "records": 19,
+    "roster 18": {
+      "records": 17,
       "anomalous": 0,
-      "usable": 19
+      "usable": 17
     },
     "roster 19": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
+    },
+    "roster 20": {
+      "records": 17,
+      "anomalous": 0,
+      "usable": 17
+    },
+    "roster 21": {
+      "records": 17,
+      "anomalous": 0,
+      "usable": 17
     },
     "roster 22": {
       "records": 17,
@@ -1800,32 +1845,22 @@
       "anomalous": 0,
       "usable": 18
     },
-    "roster 24": {
-      "records": 17,
-      "anomalous": 0,
-      "usable": 17
-    },
-    "roster 20": {
-      "records": 17,
-      "anomalous": 0,
-      "usable": 17
-    },
     "roster 28": {
       "records": 17,
       "anomalous": 0,
       "usable": 17
     },
-    "roster 26": {
-      "records": 18,
-      "anomalous": 0,
-      "usable": 18
-    },
-    "roster 21": {
+    "roster 24": {
       "records": 17,
       "anomalous": 0,
       "usable": 17
     },
     "roster 27": {
+      "records": 18,
+      "anomalous": 0,
+      "usable": 18
+    },
+    "roster 26": {
       "records": 18,
       "anomalous": 0,
       "usable": 18
@@ -1844,15 +1879,15 @@
   "schedule": {
     "season": "2026-27",
     "timezone": "America/New_York",
-    "completed_events": 329,
+    "completed_events": 336,
     "published_events": 1230,
     "undated_events": 0,
     "first_game": "2026-10-20",
     "last_game": "2027-04-11",
     "coverage": "All dated regular-season events currently published by ESPN; excludes preseason/postseason",
-    "start": "2026-12-06",
-    "end": "2026-12-27",
-    "events_in_window": 148
+    "start": "2026-12-07",
+    "end": "2027-01-03",
+    "events_in_window": 193
   },
   "source_warnings": [
     {
@@ -1876,20 +1911,20 @@
       "reason": "unknown minutes '--'"
     }
   ],
-  "current_stats_last_game": "2026-12-05",
+  "current_stats_last_game": "2026-12-06",
   "recent_windows": {
-    "start_7": "2026-11-29",
-    "start_14": "2026-11-22",
-    "end_exclusive": "2026-12-06",
+    "start_7": "2026-11-30",
+    "start_14": "2026-11-23",
+    "end_exclusive": "2026-12-07",
     "timezone": "America/New_York"
   },
   "players_2027": {
     "season": "2026-27",
-    "population": 490,
+    "population": 491,
     "season_type": "Regular Season",
     "source_period_start": "2026-10-20",
-    "source_period_end": "2026-12-05",
-    "shooting_complete": 490,
+    "source_period_end": "2026-12-06",
+    "shooting_complete": 491,
     "source": "ESPN completed game boxscores"
   },
   "current_stats_source": {
@@ -2232,7 +2267,14 @@
       "401909450",
       "401909451",
       "401909452",
-      "401909453"
+      "401909453",
+      "401937096",
+      "401937097",
+      "401937098",
+      "401937099",
+      "401937100",
+      "401937101",
+      "401937102"
     ],
     "included_events": [
       "401909088",
@@ -2563,11 +2605,18 @@
       "401909450",
       "401909451",
       "401909452",
-      "401909453"
+      "401909453",
+      "401937096",
+      "401937097",
+      "401937098",
+      "401937099",
+      "401937100",
+      "401937101",
+      "401937102"
     ],
     "skipped_events": [],
-    "player_game_rows": 7272,
-    "players": 490,
+    "player_game_rows": 7426,
+    "players": 491,
     "minutes_unknown_player_games": [
       {
         "event_id": "401909095",
@@ -2594,7 +2643,7 @@
         "date": "2026-11-30"
       }
     ],
-    "latest_completed_game": "2026-12-05"
+    "latest_completed_game": "2026-12-06"
   },
   "players_2026": {
     "season": "2025-26",
@@ -2615,7 +2664,7 @@
     "window": "last 10 completed regular-season games per team; previous season carryover",
     "eligible_teams": 30,
     "total_teams": 30,
-    "last_game": "2026-12-05",
+    "last_game": "2026-12-06",
     "teams": {
       "ATL": {
         "Estimated": true,
@@ -2745,7 +2794,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 115.60996024272859,
-        "Rank": 24,
+        "Rank": 23,
         "Population": 30,
         "Start": "2026-11-09",
         "End": "2026-12-02",
@@ -2786,7 +2835,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 112.03849175176747,
-        "Rank": 13,
+        "Rank": 12,
         "Population": 30,
         "Start": "2026-11-14",
         "End": "2026-12-03",
@@ -2826,15 +2875,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 119.36892240523915,
+        "DefRtg": 118.70503597122303,
         "Rank": 28,
         "Population": 30,
-        "Start": "2026-11-13",
-        "End": "2026-12-03",
+        "Start": "2026-11-14",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937098",
           "401910087",
           "401910068",
           "401910054",
@@ -2843,10 +2893,10 @@
           "401909307",
           "401910007",
           "401909995",
-          "401909981",
-          "401909298"
+          "401909981"
         ],
         "GameIds": [
+          "401937098",
           "401910087",
           "401910068",
           "401910054",
@@ -2855,12 +2905,11 @@
           "401909307",
           "401910007",
           "401909995",
-          "401909981",
-          "401909298"
+          "401909981"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1203.0,
-        "EstimatedOpponentPossessions": 1007.8,
+        "OpponentPoints": 1188.0,
+        "EstimatedOpponentPossessions": 1000.8,
         "Issue": null
       },
       "DAL": {
@@ -2868,7 +2917,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 114.24541607898448,
-        "Rank": 20,
+        "Rank": 19,
         "Population": 30,
         "Start": "2026-11-14",
         "End": "2026-12-04",
@@ -2908,15 +2957,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 114.7139498432602,
+        "DefRtg": 114.50756831138196,
         "Rank": 21,
         "Population": 30,
-        "Start": "2026-11-14",
-        "End": "2026-12-02",
+        "Start": "2026-11-16",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937102",
           "401910077",
           "401910062",
           "401910057",
@@ -2925,10 +2975,10 @@
           "401910032",
           "401909312",
           "401910015",
-          "401910001",
-          "401909980"
+          "401910001"
         ],
         "GameIds": [
+          "401937102",
           "401910077",
           "401910062",
           "401910057",
@@ -2937,12 +2987,11 @@
           "401910032",
           "401909312",
           "401910015",
-          "401910001",
-          "401909980"
+          "401910001"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1171.0,
-        "EstimatedOpponentPossessions": 1020.8,
+        "OpponentPoints": 1165.0,
+        "EstimatedOpponentPossessions": 1017.4,
         "Issue": null
       },
       "DET": {
@@ -2950,7 +2999,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 104.87551867219915,
-        "Rank": 3,
+        "Rank": 2,
         "Population": 30,
         "Start": "2026-11-17",
         "End": "2026-12-05",
@@ -3031,15 +3080,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 113.49382965810237,
-        "Rank": 17,
+        "DefRtg": 112.77586555982992,
+        "Rank": 15,
         "Population": 30,
-        "Start": "2026-11-13",
-        "End": "2026-12-01",
+        "Start": "2026-11-15",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937096",
           "401910072",
           "401910064",
           "401910050",
@@ -3048,10 +3098,10 @@
           "401909312",
           "401910008",
           "401909998",
-          "401909991",
-          "401909301"
+          "401909991"
         ],
         "GameIds": [
+          "401937096",
           "401910072",
           "401910064",
           "401910050",
@@ -3060,12 +3110,11 @@
           "401909312",
           "401910008",
           "401909998",
-          "401909991",
-          "401909301"
+          "401909991"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1122.0,
-        "EstimatedOpponentPossessions": 988.6,
+        "OpponentPoints": 1114.0,
+        "EstimatedOpponentPossessions": 987.8000000000001,
         "Issue": null
       },
       "IND": {
@@ -3073,7 +3122,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 112.84046692607004,
-        "Rank": 15,
+        "Rank": 16,
         "Population": 30,
         "Start": "2026-11-13",
         "End": "2026-12-02",
@@ -3113,15 +3162,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 114.1183599272874,
-        "Rank": 19,
+        "DefRtg": 114.25682507583416,
+        "Rank": 20,
         "Population": 30,
-        "Start": "2026-11-15",
-        "End": "2026-12-02",
+        "Start": "2026-11-17",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937100",
           "401910084",
           "401910073",
           "401910059",
@@ -3130,10 +3180,10 @@
           "401910043",
           "401910025",
           "401910022",
-          "401910006",
-          "401909987"
+          "401910006"
         ],
         "GameIds": [
+          "401937100",
           "401910084",
           "401910073",
           "401910059",
@@ -3142,27 +3192,27 @@
           "401910043",
           "401910025",
           "401910022",
-          "401910006",
-          "401909987"
+          "401910006"
         ],
         "MissingGames": [],
         "OpponentPoints": 1130.0,
-        "EstimatedOpponentPossessions": 990.2000000000002,
+        "EstimatedOpponentPossessions": 989.0000000000001,
         "Issue": null
       },
       "LAL": {
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 108.58231401644275,
-        "Rank": 7,
+        "DefRtg": 108.24845216696626,
+        "Rank": 6,
         "Population": 30,
-        "Start": "2026-11-11",
-        "End": "2026-12-02",
+        "Start": "2026-11-15",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937101",
           "401910081",
           "401910064",
           "401910051",
@@ -3171,10 +3221,10 @@
           "401909313",
           "401910017",
           "401910005",
-          "401909986",
-          "401909971"
+          "401909986"
         ],
         "GameIds": [
+          "401937101",
           "401910081",
           "401910064",
           "401910051",
@@ -3183,12 +3233,11 @@
           "401909313",
           "401910017",
           "401910005",
-          "401909986",
-          "401909971"
+          "401909986"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1083.0,
-        "EstimatedOpponentPossessions": 997.4,
+        "OpponentPoints": 1084.0,
+        "EstimatedOpponentPossessions": 1001.3999999999999,
         "Issue": null
       },
       "MEM": {
@@ -3196,7 +3245,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 108.38940285954584,
-        "Rank": 6,
+        "Rank": 7,
         "Population": 30,
         "Start": "2026-11-18",
         "End": "2026-12-05",
@@ -3277,15 +3326,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 115.72612470402527,
-        "Rank": 25,
+        "DefRtg": 118.25192802056557,
+        "Rank": 27,
         "Population": 30,
-        "Start": "2026-11-15",
-        "End": "2026-12-02",
+        "Start": "2026-11-18",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937097",
           "401910080",
           "401910066",
           "401910049",
@@ -3294,10 +3344,10 @@
           "401910039",
           "401910023",
           "401910020",
-          "401910009",
-          "401909992"
+          "401910009"
         ],
         "GameIds": [
+          "401937097",
           "401910080",
           "401910066",
           "401910049",
@@ -3306,27 +3356,27 @@
           "401910039",
           "401910023",
           "401910020",
-          "401910009",
-          "401909992"
+          "401910009"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1173.0,
-        "EstimatedOpponentPossessions": 1013.5999999999999,
+        "OpponentPoints": 1196.0,
+        "EstimatedOpponentPossessions": 1011.3999999999999,
         "Issue": null
       },
       "MIN": {
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 104.2896497441952,
-        "Rank": 2,
+        "DefRtg": 105.21121200157916,
+        "Rank": 3,
         "Population": 30,
-        "Start": "2026-11-16",
-        "End": "2026-12-02",
+        "Start": "2026-11-17",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937100",
           "401910084",
           "401910074",
           "401910060",
@@ -3335,10 +3385,10 @@
           "401910040",
           "401910026",
           "401910021",
-          "401910003",
-          "401909999"
+          "401910003"
         ],
         "GameIds": [
+          "401937100",
           "401910084",
           "401910074",
           "401910060",
@@ -3347,12 +3397,11 @@
           "401910040",
           "401910026",
           "401910021",
-          "401910003",
-          "401909999"
+          "401910003"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1060.0,
-        "EstimatedOpponentPossessions": 1016.4,
+        "OpponentPoints": 1066.0,
+        "EstimatedOpponentPossessions": 1013.1999999999999,
         "Issue": null
       },
       "NOP": {
@@ -3360,7 +3409,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 113.4786917740337,
-        "Rank": 16,
+        "Rank": 17,
         "Population": 30,
         "Start": "2026-11-14",
         "End": "2026-12-02",
@@ -3400,15 +3449,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 110.54766734279919,
-        "Rank": 10,
+        "DefRtg": 112.37451341938127,
+        "Rank": 13,
         "Population": 30,
-        "Start": "2026-11-15",
-        "End": "2026-12-02",
+        "Start": "2026-11-17",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937099",
           "401910080",
           "401910071",
           "401910056",
@@ -3417,10 +3467,10 @@
           "401910034",
           "401910024",
           "401910021",
-          "401910002",
-          "401909990"
+          "401910002"
         ],
         "GameIds": [
+          "401937099",
           "401910080",
           "401910071",
           "401910056",
@@ -3429,27 +3479,27 @@
           "401910034",
           "401910024",
           "401910021",
-          "401910002",
-          "401909990"
+          "401910002"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1090.0,
-        "EstimatedOpponentPossessions": 986.0,
+        "OpponentPoints": 1097.0,
+        "EstimatedOpponentPossessions": 976.2,
         "Issue": null
       },
       "OKC": {
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 115.55421928242133,
-        "Rank": 23,
+        "DefRtg": 115.90863554397917,
+        "Rank": 24,
         "Population": 30,
-        "Start": "2026-11-13",
-        "End": "2026-12-02",
+        "Start": "2026-11-15",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937101",
           "401910082",
           "401910063",
           "401910049",
@@ -3458,10 +3508,10 @@
           "401910030",
           "401909310",
           "401910014",
-          "401909993",
-          "401909304"
+          "401909993"
         ],
         "GameIds": [
+          "401937101",
           "401910082",
           "401910063",
           "401910049",
@@ -3470,27 +3520,27 @@
           "401910030",
           "401909310",
           "401910014",
-          "401909993",
-          "401909304"
+          "401909993"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1153.0,
-        "EstimatedOpponentPossessions": 997.8,
+        "OpponentPoints": 1157.0,
+        "EstimatedOpponentPossessions": 998.1999999999999,
         "Issue": null
       },
       "ORL": {
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 110.27253668763105,
+        "DefRtg": 109.54469507101086,
         "Rank": 9,
         "Population": 30,
-        "Start": "2026-11-11",
-        "End": "2026-12-02",
+        "Start": "2026-11-13",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937098",
           "401910079",
           "401910055",
           "401910046",
@@ -3499,10 +3549,10 @@
           "401909306",
           "401910010",
           "401909994",
-          "401909297",
-          "401909973"
+          "401909297"
         ],
         "GameIds": [
+          "401937098",
           "401910079",
           "401910055",
           "401910046",
@@ -3511,12 +3561,11 @@
           "401909306",
           "401910010",
           "401909994",
-          "401909297",
-          "401909973"
+          "401909297"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1052.0,
-        "EstimatedOpponentPossessions": 953.9999999999999,
+        "OpponentPoints": 1049.0,
+        "EstimatedOpponentPossessions": 957.5999999999999,
         "Issue": null
       },
       "PHI": {
@@ -3564,15 +3613,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 111.39011651265568,
-        "Rank": 12,
+        "DefRtg": 111.010101010101,
+        "Rank": 11,
         "Population": 30,
-        "Start": "2026-11-15",
-        "End": "2026-12-02",
+        "Start": "2026-11-16",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937096",
           "401910083",
           "401910073",
           "401910053",
@@ -3581,10 +3631,10 @@
           "401910042",
           "401909311",
           "401910018",
-          "401910001",
-          "401909986"
+          "401910001"
         ],
         "GameIds": [
+          "401937096",
           "401910083",
           "401910073",
           "401910053",
@@ -3593,12 +3643,11 @@
           "401910042",
           "401909311",
           "401910018",
-          "401910001",
-          "401909986"
+          "401910001"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1109.0,
-        "EstimatedOpponentPossessions": 995.6,
+        "OpponentPoints": 1099.0,
+        "EstimatedOpponentPossessions": 990.0000000000001,
         "Issue": null
       },
       "POR": {
@@ -3646,15 +3695,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 117.97865915039259,
-        "Rank": 27,
+        "DefRtg": 118.09350333940498,
+        "Rank": 26,
         "Population": 30,
-        "Start": "2026-11-13",
-        "End": "2026-12-02",
+        "Start": "2026-11-15",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937102",
           "401910083",
           "401910067",
           "401910060",
@@ -3663,10 +3713,10 @@
           "401910028",
           "401909313",
           "401910018",
-          "401909993",
-          "401909303"
+          "401909993"
         ],
         "GameIds": [
+          "401937102",
           "401910083",
           "401910067",
           "401910060",
@@ -3675,12 +3725,11 @@
           "401910028",
           "401909313",
           "401910018",
-          "401909993",
-          "401909303"
+          "401909993"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1172.0,
-        "EstimatedOpponentPossessions": 993.4,
+        "OpponentPoints": 1167.0,
+        "EstimatedOpponentPossessions": 988.2,
         "Issue": null
       },
       "SAS": {
@@ -3729,7 +3778,7 @@
         "Complete": true,
         "Games": 10,
         "DefRtg": 116.14049759565127,
-        "Rank": 26,
+        "Rank": 25,
         "Population": 30,
         "Start": "2026-11-12",
         "End": "2026-12-02",
@@ -3769,15 +3818,16 @@
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 111.03281658949064,
-        "Rank": 11,
+        "DefRtg": 109.8703888334995,
+        "Rank": 10,
         "Population": 30,
-        "Start": "2026-11-15",
-        "End": "2026-12-03",
+        "Start": "2026-11-17",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937097",
           "401910089",
           "401910075",
           "401910053",
@@ -3786,10 +3836,10 @@
           "401910033",
           "401909311",
           "401910017",
-          "401910006",
-          "401909988"
+          "401910006"
         ],
         "GameIds": [
+          "401937097",
           "401910089",
           "401910075",
           "401910053",
@@ -3798,27 +3848,27 @@
           "401910033",
           "401909311",
           "401910017",
-          "401910006",
-          "401909988"
+          "401910006"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1103.0,
-        "EstimatedOpponentPossessions": 993.4,
+        "OpponentPoints": 1102.0,
+        "EstimatedOpponentPossessions": 1003.0,
         "Issue": null
       },
       "WAS": {
         "Estimated": true,
         "Complete": true,
         "Games": 10,
-        "DefRtg": 120.15581302437074,
+        "DefRtg": 118.8591149005278,
         "Rank": 29,
         "Population": 30,
-        "Start": "2026-11-12",
-        "End": "2026-12-03",
+        "Start": "2026-11-15",
+        "End": "2026-12-06",
         "Seasons": [
           "2026-27"
         ],
         "SelectedGameIds": [
+          "401937099",
           "401910086",
           "401910061",
           "401910046",
@@ -3827,10 +3877,10 @@
           "401909309",
           "401910012",
           "401909996",
-          "401909991",
-          "401909977"
+          "401909991"
         ],
         "GameIds": [
+          "401937099",
           "401910086",
           "401910061",
           "401910046",
@@ -3839,12 +3889,11 @@
           "401909309",
           "401910012",
           "401909996",
-          "401909991",
-          "401909977"
+          "401909991"
         ],
         "MissingGames": [],
-        "OpponentPoints": 1203.0,
-        "EstimatedOpponentPossessions": 1001.2,
+        "OpponentPoints": 1171.0,
+        "EstimatedOpponentPossessions": 985.2,
         "Issue": null
       }
     }
@@ -4001,13 +4050,13 @@
       "events": 57
     }
   ],
-  "generated_at": "2026-12-06 16:05 UTC",
+  "generated_at": "2026-12-07 20:26 UTC",
   "stats_source": "ESPN",
   "defense_source": "ESPN",
   "period_populations": {
-    "Season": 490,
-    "L7": 368,
-    "L14": 420,
+    "Season": 491,
+    "L7": 371,
+    "L14": 419,
     "LastSeason": 578
   },
   "roto_references": {
@@ -4052,21 +4101,21 @@
       },
       {
         "id": "3202",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 463.0,
-          "REB": 119.0,
-          "AST": 83.0,
+          "PTS": 478.0,
+          "REB": 120.0,
+          "AST": 86.0,
           "3PM": 37.0,
           "STL": 11.0,
           "BLK": 17.0,
           "TO": 61.0
         },
         "shots": {
-          "FGM": 149.0,
-          "FGA": 285.0,
-          "FTM": 128.0,
-          "FTA": 146.0
+          "FGM": 155.0,
+          "FGA": 296.0,
+          "FTM": 131.0,
+          "FTA": 149.0
         }
       },
       {
@@ -4109,21 +4158,21 @@
       },
       {
         "id": "3448",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 308.0,
-          "REB": 113.0,
-          "AST": 38.0,
+          "PTS": 309.0,
+          "REB": 120.0,
+          "AST": 39.0,
           "3PM": 38.0,
-          "STL": 11.0,
-          "BLK": 17.0,
-          "TO": 27.0
+          "STL": 12.0,
+          "BLK": 19.0,
+          "TO": 28.0
         },
         "shots": {
           "FGM": 114.0,
-          "FGA": 216.0,
-          "FTM": 42.0,
-          "FTA": 55.0
+          "FGA": 221.0,
+          "FTM": 43.0,
+          "FTA": 57.0
         }
       },
       {
@@ -4147,38 +4196,38 @@
       },
       {
         "id": "3978",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 169.0,
-          "REB": 35.0,
-          "AST": 38.0,
+          "PTS": 188.0,
+          "REB": 40.0,
+          "AST": 40.0,
           "3PM": 3.0,
-          "STL": 11.0,
+          "STL": 13.0,
           "BLK": 2.0,
           "TO": 20.0
         },
         "shots": {
-          "FGM": 56.0,
-          "FGA": 141.0,
-          "FTM": 54.0,
-          "FTA": 64.0
+          "FGM": 63.0,
+          "FGA": 152.0,
+          "FTM": 59.0,
+          "FTA": 70.0
         }
       },
       {
         "id": "3992",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 382.0,
-          "REB": 93.0,
-          "AST": 128.0,
-          "3PM": 56.0,
+          "PTS": 394.0,
+          "REB": 98.0,
+          "AST": 133.0,
+          "3PM": 60.0,
           "STL": 16.0,
           "BLK": 9.0,
-          "TO": 62.0
+          "TO": 63.0
         },
         "shots": {
-          "FGM": 107.0,
-          "FGA": 263.0,
+          "FGM": 111.0,
+          "FGA": 280.0,
           "FTM": 112.0,
           "FTA": 127.0
         }
@@ -4280,19 +4329,19 @@
       },
       {
         "id": "6478",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
           "PTS": 76.0,
-          "REB": 60.0,
+          "REB": 62.0,
           "AST": 20.0,
           "3PM": 10.0,
           "STL": 3.0,
-          "BLK": 5.0,
-          "TO": 9.0
+          "BLK": 6.0,
+          "TO": 10.0
         },
         "shots": {
           "FGM": 29.0,
-          "FGA": 69.0,
+          "FGA": 72.0,
           "FTM": 8.0,
           "FTA": 9.0
         }
@@ -4318,40 +4367,40 @@
       },
       {
         "id": "6583",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 474.0,
-          "REB": 196.0,
-          "AST": 45.0,
+          "PTS": 511.0,
+          "REB": 212.0,
+          "AST": 49.0,
           "3PM": 14.0,
-          "STL": 22.0,
-          "BLK": 25.0,
+          "STL": 23.0,
+          "BLK": 26.0,
           "TO": 37.0
         },
         "shots": {
-          "FGM": 181.0,
-          "FGA": 344.0,
-          "FTM": 98.0,
-          "FTA": 119.0
+          "FGM": 195.0,
+          "FGA": 367.0,
+          "FTM": 107.0,
+          "FTA": 132.0
         }
       },
       {
         "id": "6585",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 67.0,
-          "REB": 134.0,
-          "AST": 17.0,
+          "PTS": 73.0,
+          "REB": 139.0,
+          "AST": 18.0,
           "3PM": 2.0,
           "STL": 6.0,
           "BLK": 12.0,
-          "TO": 17.0
+          "TO": 18.0
         },
         "shots": {
-          "FGM": 29.0,
-          "FGA": 69.0,
-          "FTM": 7.0,
-          "FTA": 12.0
+          "FGM": 31.0,
+          "FGA": 72.0,
+          "FTM": 9.0,
+          "FTA": 14.0
         }
       },
       {
@@ -4394,19 +4443,19 @@
       },
       {
         "id": "6609",
-        "gp": 14.0,
+        "gp": 15.0,
         "totals": {
-          "PTS": 54.0,
-          "REB": 26.0,
+          "PTS": 57.0,
+          "REB": 28.0,
           "AST": 15.0,
-          "3PM": 10.0,
+          "3PM": 11.0,
           "STL": 5.0,
           "BLK": 0.0,
-          "TO": 12.0
+          "TO": 13.0
         },
         "shots": {
-          "FGM": 18.0,
-          "FGA": 42.0,
+          "FGM": 19.0,
+          "FGA": 45.0,
           "FTM": 8.0,
           "FTA": 11.0
         }
@@ -4698,26 +4747,26 @@
       },
       {
         "id": "2990992",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 109.0,
-          "REB": 39.0,
-          "AST": 45.0,
+          "PTS": 111.0,
+          "REB": 43.0,
+          "AST": 47.0,
           "3PM": 20.0,
           "STL": 13.0,
           "BLK": 6.0,
-          "TO": 32.0
+          "TO": 33.0
         },
         "shots": {
-          "FGM": 37.0,
-          "FGA": 98.0,
+          "FGM": 38.0,
+          "FGA": 102.0,
           "FTM": 15.0,
           "FTA": 19.0
         }
       },
       {
         "id": "2991043",
-        "gp": 7.0,
+        "gp": 8.0,
         "totals": {
           "PTS": 21.0,
           "REB": 10.0,
@@ -4755,76 +4804,76 @@
       },
       {
         "id": "2991139",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 144.0,
-          "REB": 86.0,
-          "AST": 82.0,
-          "3PM": 13.0,
+          "PTS": 149.0,
+          "REB": 92.0,
+          "AST": 84.0,
+          "3PM": 14.0,
           "STL": 38.0,
           "BLK": 10.0,
-          "TO": 32.0
+          "TO": 35.0
         },
         "shots": {
-          "FGM": 55.0,
-          "FGA": 116.0,
+          "FGM": 57.0,
+          "FGA": 121.0,
           "FTM": 21.0,
           "FTA": 25.0
         }
       },
       {
         "id": "2991230",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 243.0,
-          "REB": 49.0,
-          "AST": 103.0,
-          "3PM": 50.0,
-          "STL": 20.0,
+          "PTS": 252.0,
+          "REB": 51.0,
+          "AST": 111.0,
+          "3PM": 51.0,
+          "STL": 22.0,
           "BLK": 8.0,
           "TO": 19.0
         },
         "shots": {
-          "FGM": 86.0,
-          "FGA": 198.0,
-          "FTM": 21.0,
-          "FTA": 29.0
+          "FGM": 88.0,
+          "FGA": 206.0,
+          "FTM": 25.0,
+          "FTA": 34.0
         }
       },
       {
         "id": "2991235",
-        "gp": 7.0,
+        "gp": 8.0,
         "totals": {
-          "PTS": 27.0,
-          "REB": 32.0,
+          "PTS": 30.0,
+          "REB": 34.0,
           "AST": 8.0,
           "3PM": 0.0,
-          "STL": 2.0,
+          "STL": 3.0,
           "BLK": 2.0,
-          "TO": 4.0
+          "TO": 5.0
         },
         "shots": {
           "FGM": 11.0,
-          "FGA": 22.0,
-          "FTM": 5.0,
-          "FTA": 8.0
+          "FGA": 23.0,
+          "FTM": 8.0,
+          "FTA": 11.0
         }
       },
       {
         "id": "2991350",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 148.0,
-          "REB": 56.0,
-          "AST": 44.0,
-          "3PM": 28.0,
-          "STL": 21.0,
+          "PTS": 157.0,
+          "REB": 58.0,
+          "AST": 49.0,
+          "3PM": 29.0,
+          "STL": 22.0,
           "BLK": 11.0,
-          "TO": 19.0
+          "TO": 24.0
         },
         "shots": {
-          "FGM": 48.0,
-          "FGA": 96.0,
+          "FGM": 52.0,
+          "FGA": 103.0,
           "FTM": 24.0,
           "FTA": 28.0
         }
@@ -4850,10 +4899,10 @@
       },
       {
         "id": "2995706",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 169.0,
-          "REB": 111.0,
+          "PTS": 176.0,
+          "REB": 113.0,
           "AST": 35.0,
           "3PM": 23.0,
           "STL": 10.0,
@@ -4861,29 +4910,29 @@
           "TO": 20.0
         },
         "shots": {
-          "FGM": 70.0,
-          "FGA": 146.0,
-          "FTM": 6.0,
-          "FTA": 10.0
+          "FGM": 73.0,
+          "FGA": 153.0,
+          "FTM": 7.0,
+          "FTA": 11.0
         }
       },
       {
         "id": "3032976",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 179.0,
-          "REB": 215.0,
-          "AST": 40.0,
+          "PTS": 188.0,
+          "REB": 222.0,
+          "AST": 42.0,
           "3PM": 0.0,
           "STL": 13.0,
           "BLK": 21.0,
-          "TO": 25.0
+          "TO": 27.0
         },
         "shots": {
-          "FGM": 66.0,
-          "FGA": 130.0,
-          "FTM": 47.0,
-          "FTA": 108.0
+          "FGM": 70.0,
+          "FGA": 135.0,
+          "FTM": 48.0,
+          "FTA": 111.0
         }
       },
       {
@@ -4983,38 +5032,38 @@
       },
       {
         "id": "3062679",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
-          "PTS": 130.0,
-          "REB": 115.0,
-          "AST": 78.0,
-          "3PM": 24.0,
+          "PTS": 145.0,
+          "REB": 123.0,
+          "AST": 82.0,
+          "3PM": 27.0,
           "STL": 25.0,
           "BLK": 5.0,
           "TO": 27.0
         },
         "shots": {
-          "FGM": 49.0,
-          "FGA": 136.0,
-          "FTM": 8.0,
-          "FTA": 15.0
+          "FGM": 53.0,
+          "FGA": 145.0,
+          "FTM": 12.0,
+          "FTA": 20.0
         }
       },
       {
         "id": "3064290",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 206.0,
-          "REB": 91.0,
-          "AST": 41.0,
-          "3PM": 18.0,
+          "PTS": 215.0,
+          "REB": 98.0,
+          "AST": 45.0,
+          "3PM": 19.0,
           "STL": 15.0,
-          "BLK": 8.0,
-          "TO": 20.0
+          "BLK": 11.0,
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 71.0,
-          "FGA": 167.0,
+          "FGM": 75.0,
+          "FGA": 175.0,
           "FTM": 46.0,
           "FTA": 61.0
         }
@@ -5135,40 +5184,40 @@
       },
       {
         "id": "3102530",
-        "gp": 4.0,
+        "gp": 5.0,
         "totals": {
-          "PTS": 29.0,
-          "REB": 30.0,
-          "AST": 35.0,
+          "PTS": 35.0,
+          "REB": 38.0,
+          "AST": 42.0,
           "3PM": 4.0,
-          "STL": 3.0,
+          "STL": 4.0,
           "BLK": 0.0,
-          "TO": 11.0
+          "TO": 12.0
         },
         "shots": {
-          "FGM": 11.0,
-          "FGA": 24.0,
-          "FTM": 3.0,
-          "FTA": 5.0
+          "FGM": 13.0,
+          "FGA": 26.0,
+          "FTM": 5.0,
+          "FTA": 7.0
         }
       },
       {
         "id": "3112335",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 481.0,
-          "REB": 223.0,
-          "AST": 178.0,
-          "3PM": 26.0,
-          "STL": 31.0,
-          "BLK": 17.0,
-          "TO": 71.0
+          "PTS": 511.0,
+          "REB": 236.0,
+          "AST": 188.0,
+          "3PM": 28.0,
+          "STL": 32.0,
+          "BLK": 18.0,
+          "TO": 74.0
         },
         "shots": {
-          "FGM": 185.0,
-          "FGA": 349.0,
-          "FTM": 85.0,
-          "FTA": 96.0
+          "FGM": 197.0,
+          "FGA": 372.0,
+          "FTM": 89.0,
+          "FTA": 100.0
         }
       },
       {
@@ -5211,19 +5260,19 @@
       },
       {
         "id": "3133626",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 188.0,
-          "REB": 87.0,
-          "AST": 32.0,
-          "3PM": 35.0,
-          "STL": 17.0,
+          "PTS": 197.0,
+          "REB": 93.0,
+          "AST": 33.0,
+          "3PM": 38.0,
+          "STL": 18.0,
           "BLK": 8.0,
-          "TO": 8.0
+          "TO": 10.0
         },
         "shots": {
-          "FGM": 70.0,
-          "FGA": 149.0,
+          "FGM": 73.0,
+          "FGA": 158.0,
           "FTM": 13.0,
           "FTA": 21.0
         }
@@ -5249,7 +5298,7 @@
       },
       {
         "id": "3133635",
-        "gp": 15.0,
+        "gp": 16.0,
         "totals": {
           "PTS": 82.0,
           "REB": 20.0,
@@ -5287,21 +5336,21 @@
       },
       {
         "id": "3134907",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 279.0,
+          "PTS": 283.0,
           "REB": 112.0,
           "AST": 51.0,
           "3PM": 40.0,
           "STL": 16.0,
-          "BLK": 9.0,
-          "TO": 34.0
+          "BLK": 10.0,
+          "TO": 35.0
         },
         "shots": {
-          "FGM": 105.0,
-          "FGA": 231.0,
-          "FTM": 29.0,
-          "FTA": 55.0
+          "FGM": 106.0,
+          "FGA": 235.0,
+          "FTM": 31.0,
+          "FTA": 57.0
         }
       },
       {
@@ -5382,64 +5431,64 @@
       },
       {
         "id": "3136193",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 515.0,
+          "PTS": 546.0,
           "REB": 61.0,
-          "AST": 109.0,
-          "3PM": 44.0,
+          "AST": 114.0,
+          "3PM": 45.0,
           "STL": 23.0,
           "BLK": 6.0,
-          "TO": 53.0
+          "TO": 57.0
         },
         "shots": {
-          "FGM": 175.0,
-          "FGA": 379.0,
-          "FTM": 121.0,
-          "FTA": 133.0
+          "FGM": 183.0,
+          "FGA": 396.0,
+          "FTM": 135.0,
+          "FTA": 148.0
         }
       },
       {
         "id": "3136195",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 430.0,
-          "REB": 266.0,
-          "AST": 86.0,
-          "3PM": 40.0,
+          "PTS": 450.0,
+          "REB": 279.0,
+          "AST": 88.0,
+          "3PM": 41.0,
           "STL": 18.0,
           "BLK": 17.0,
-          "TO": 60.0
+          "TO": 64.0
         },
         "shots": {
-          "FGM": 157.0,
-          "FGA": 291.0,
-          "FTM": 76.0,
-          "FTA": 102.0
+          "FGM": 166.0,
+          "FGA": 306.0,
+          "FTM": 77.0,
+          "FTA": 104.0
         }
       },
       {
         "id": "3136196",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 153.0,
-          "REB": 100.0,
+          "PTS": 170.0,
+          "REB": 110.0,
           "AST": 29.0,
-          "3PM": 27.0,
+          "3PM": 30.0,
           "STL": 9.0,
           "BLK": 6.0,
-          "TO": 13.0
+          "TO": 14.0
         },
         "shots": {
-          "FGM": 51.0,
-          "FGA": 111.0,
+          "FGM": 58.0,
+          "FGA": 125.0,
           "FTM": 24.0,
           "FTA": 37.0
         }
       },
       {
         "id": "3136777",
-        "gp": 11.0,
+        "gp": 12.0,
         "totals": {
           "PTS": 9.0,
           "REB": 10.0,
@@ -5458,21 +5507,21 @@
       },
       {
         "id": "3137259",
-        "gp": 4.0,
+        "gp": 5.0,
         "totals": {
-          "PTS": 21.0,
+          "PTS": 30.0,
           "REB": 2.0,
-          "AST": 1.0,
-          "3PM": 6.0,
-          "STL": 3.0,
+          "AST": 6.0,
+          "3PM": 7.0,
+          "STL": 5.0,
           "BLK": 0.0,
-          "TO": 3.0
+          "TO": 5.0
         },
         "shots": {
-          "FGM": 7.0,
-          "FGA": 21.0,
-          "FTM": 1.0,
-          "FTA": 1.0
+          "FGM": 10.0,
+          "FGA": 28.0,
+          "FTM": 3.0,
+          "FTA": 3.0
         }
       },
       {
@@ -5496,19 +5545,19 @@
       },
       {
         "id": "3138196",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
-          "PTS": 219.0,
-          "REB": 58.0,
-          "AST": 41.0,
-          "3PM": 35.0,
-          "STL": 22.0,
-          "BLK": 1.0,
-          "TO": 24.0
+          "PTS": 222.0,
+          "REB": 61.0,
+          "AST": 43.0,
+          "3PM": 36.0,
+          "STL": 23.0,
+          "BLK": 2.0,
+          "TO": 25.0
         },
         "shots": {
-          "FGM": 79.0,
-          "FGA": 180.0,
+          "FGM": 80.0,
+          "FGA": 183.0,
           "FTM": 26.0,
           "FTA": 33.0
         }
@@ -5534,19 +5583,19 @@
       },
       {
         "id": "3147657",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 212.0,
-          "REB": 81.0,
-          "AST": 55.0,
-          "3PM": 28.0,
-          "STL": 22.0,
+          "PTS": 223.0,
+          "REB": 83.0,
+          "AST": 63.0,
+          "3PM": 29.0,
+          "STL": 24.0,
           "BLK": 13.0,
-          "TO": 29.0
+          "TO": 30.0
         },
         "shots": {
-          "FGM": 89.0,
-          "FGA": 203.0,
+          "FGM": 94.0,
+          "FGA": 212.0,
           "FTM": 6.0,
           "FTA": 8.0
         }
@@ -5591,21 +5640,21 @@
       },
       {
         "id": "3155526",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 325.0,
-          "REB": 77.0,
+          "PTS": 357.0,
+          "REB": 79.0,
           "AST": 52.0,
-          "3PM": 41.0,
+          "3PM": 44.0,
           "STL": 12.0,
           "BLK": 2.0,
-          "TO": 35.0
+          "TO": 38.0
         },
         "shots": {
-          "FGM": 126.0,
-          "FGA": 267.0,
-          "FTM": 32.0,
-          "FTA": 46.0
+          "FGM": 140.0,
+          "FGA": 291.0,
+          "FTM": 33.0,
+          "FTA": 47.0
         }
       },
       {
@@ -5629,21 +5678,21 @@
       },
       {
         "id": "3155942",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 300.0,
-          "REB": 263.0,
-          "AST": 105.0,
+          "PTS": 308.0,
+          "REB": 276.0,
+          "AST": 109.0,
           "3PM": 5.0,
           "STL": 11.0,
           "BLK": 2.0,
-          "TO": 62.0
+          "TO": 65.0
         },
         "shots": {
-          "FGM": 115.0,
-          "FGA": 185.0,
-          "FTM": 65.0,
-          "FTA": 86.0
+          "FGM": 117.0,
+          "FGA": 192.0,
+          "FTM": 69.0,
+          "FTA": 92.0
         }
       },
       {
@@ -5724,19 +5773,19 @@
       },
       {
         "id": "3907498",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 160.0,
-          "REB": 52.0,
-          "AST": 20.0,
-          "3PM": 35.0,
-          "STL": 49.0,
+          "PTS": 163.0,
+          "REB": 55.0,
+          "AST": 22.0,
+          "3PM": 36.0,
+          "STL": 50.0,
           "BLK": 21.0,
-          "TO": 22.0
+          "TO": 24.0
         },
         "shots": {
-          "FGM": 57.0,
-          "FGA": 126.0,
+          "FGM": 58.0,
+          "FGA": 129.0,
           "FTM": 11.0,
           "FTA": 13.0
         }
@@ -5762,21 +5811,21 @@
       },
       {
         "id": "3908809",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 526.0,
-          "REB": 93.0,
-          "AST": 108.0,
-          "3PM": 50.0,
+          "PTS": 557.0,
+          "REB": 98.0,
+          "AST": 116.0,
+          "3PM": 54.0,
           "STL": 34.0,
           "BLK": 11.0,
-          "TO": 62.0
+          "TO": 64.0
         },
         "shots": {
-          "FGM": 190.0,
-          "FGA": 392.0,
-          "FTM": 96.0,
-          "FTA": 121.0
+          "FGM": 200.0,
+          "FGA": 412.0,
+          "FTM": 103.0,
+          "FTA": 129.0
         }
       },
       {
@@ -5819,59 +5868,59 @@
       },
       {
         "id": "3913174",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
           "PTS": 153.0,
-          "REB": 35.0,
+          "REB": 36.0,
           "AST": 31.0,
           "3PM": 33.0,
-          "STL": 5.0,
+          "STL": 6.0,
           "BLK": 0.0,
           "TO": 9.0
         },
         "shots": {
           "FGM": 56.0,
-          "FGA": 114.0,
+          "FGA": 118.0,
           "FTM": 8.0,
           "FTA": 11.0
         }
       },
       {
         "id": "3913176",
-        "gp": 5.0,
+        "gp": 6.0,
         "totals": {
-          "PTS": 75.0,
-          "REB": 30.0,
-          "AST": 24.0,
-          "3PM": 6.0,
+          "PTS": 110.0,
+          "REB": 34.0,
+          "AST": 28.0,
+          "3PM": 8.0,
           "STL": 8.0,
-          "BLK": 3.0,
-          "TO": 14.0
+          "BLK": 5.0,
+          "TO": 18.0
         },
         "shots": {
-          "FGM": 28.0,
-          "FGA": 81.0,
-          "FTM": 13.0,
-          "FTA": 16.0
+          "FGM": 40.0,
+          "FGA": 102.0,
+          "FTM": 22.0,
+          "FTA": 26.0
         }
       },
       {
         "id": "3914044",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 244.0,
-          "REB": 45.0,
-          "AST": 44.0,
-          "3PM": 52.0,
+          "PTS": 259.0,
+          "REB": 47.0,
+          "AST": 46.0,
+          "3PM": 55.0,
           "STL": 12.0,
           "BLK": 3.0,
-          "TO": 20.0
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 83.0,
-          "FGA": 167.0,
-          "FTM": 26.0,
-          "FTA": 32.0
+          "FGM": 87.0,
+          "FGA": 175.0,
+          "FTM": 30.0,
+          "FTA": 37.0
         }
       },
       {
@@ -5895,21 +5944,21 @@
       },
       {
         "id": "3934672",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 557.0,
-          "REB": 68.0,
-          "AST": 132.0,
-          "3PM": 58.0,
-          "STL": 17.0,
+          "PTS": 594.0,
+          "REB": 71.0,
+          "AST": 139.0,
+          "3PM": 61.0,
+          "STL": 18.0,
           "BLK": 6.0,
-          "TO": 45.0
+          "TO": 48.0
         },
         "shots": {
-          "FGM": 196.0,
-          "FGA": 461.0,
-          "FTM": 107.0,
-          "FTA": 132.0
+          "FGM": 211.0,
+          "FGA": 487.0,
+          "FTM": 111.0,
+          "FTA": 137.0
         }
       },
       {
@@ -5933,78 +5982,78 @@
       },
       {
         "id": "3934723",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 121.0,
-          "REB": 67.0,
+          "PTS": 127.0,
+          "REB": 70.0,
           "AST": 10.0,
-          "3PM": 15.0,
+          "3PM": 16.0,
           "STL": 5.0,
-          "BLK": 5.0,
-          "TO": 4.0
+          "BLK": 6.0,
+          "TO": 6.0
         },
         "shots": {
-          "FGM": 38.0,
-          "FGA": 82.0,
-          "FTM": 30.0,
-          "FTA": 39.0
+          "FGM": 40.0,
+          "FGA": 86.0,
+          "FTM": 31.0,
+          "FTA": 41.0
         }
       },
       {
         "id": "3936099",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 221.0,
-          "REB": 89.0,
-          "AST": 23.0,
+          "PTS": 230.0,
+          "REB": 94.0,
+          "AST": 24.0,
           "3PM": 32.0,
-          "STL": 20.0,
+          "STL": 24.0,
           "BLK": 18.0,
-          "TO": 22.0
+          "TO": 25.0
         },
         "shots": {
-          "FGM": 80.0,
-          "FGA": 151.0,
-          "FTM": 29.0,
-          "FTA": 45.0
+          "FGM": 83.0,
+          "FGA": 155.0,
+          "FTM": 32.0,
+          "FTA": 49.0
         }
       },
       {
         "id": "3936299",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 506.0,
-          "REB": 88.0,
-          "AST": 99.0,
-          "3PM": 62.0,
-          "STL": 24.0,
-          "BLK": 18.0,
-          "TO": 46.0
+          "PTS": 521.0,
+          "REB": 91.0,
+          "AST": 105.0,
+          "3PM": 63.0,
+          "STL": 25.0,
+          "BLK": 19.0,
+          "TO": 48.0
         },
         "shots": {
-          "FGM": 168.0,
-          "FGA": 332.0,
+          "FGM": 175.0,
+          "FGA": 346.0,
           "FTM": 108.0,
           "FTA": 121.0
         }
       },
       {
         "id": "3945274",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 726.0,
-          "REB": 132.0,
-          "AST": 157.0,
-          "3PM": 93.0,
-          "STL": 39.0,
+          "PTS": 753.0,
+          "REB": 142.0,
+          "AST": 165.0,
+          "3PM": 96.0,
+          "STL": 40.0,
           "BLK": 12.0,
-          "TO": 100.0
+          "TO": 103.0
         },
         "shots": {
-          "FGM": 233.0,
-          "FGA": 509.0,
-          "FTM": 167.0,
-          "FTA": 193.0
+          "FGM": 241.0,
+          "FGA": 531.0,
+          "FTM": 175.0,
+          "FTA": 203.0
         }
       },
       {
@@ -6047,19 +6096,19 @@
       },
       {
         "id": "4065663",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 91.0,
+          "PTS": 93.0,
           "REB": 59.0,
-          "AST": 21.0,
+          "AST": 24.0,
           "3PM": 14.0,
-          "STL": 20.0,
-          "BLK": 4.0,
-          "TO": 21.0
+          "STL": 22.0,
+          "BLK": 5.0,
+          "TO": 22.0
         },
         "shots": {
-          "FGM": 27.0,
-          "FGA": 85.0,
+          "FGM": 28.0,
+          "FGA": 89.0,
           "FTM": 23.0,
           "FTA": 31.0
         }
@@ -6104,21 +6153,21 @@
       },
       {
         "id": "4065732",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 264.0,
-          "REB": 83.0,
-          "AST": 40.0,
-          "3PM": 36.0,
-          "STL": 12.0,
-          "BLK": 3.0,
-          "TO": 28.0
+          "PTS": 290.0,
+          "REB": 93.0,
+          "AST": 44.0,
+          "3PM": 39.0,
+          "STL": 13.0,
+          "BLK": 4.0,
+          "TO": 30.0
         },
         "shots": {
-          "FGM": 90.0,
-          "FGA": 211.0,
-          "FTM": 48.0,
-          "FTA": 65.0
+          "FGM": 99.0,
+          "FGA": 228.0,
+          "FTM": 53.0,
+          "FTA": 71.0
         }
       },
       {
@@ -6142,21 +6191,21 @@
       },
       {
         "id": "4065778",
-        "gp": 15.0,
+        "gp": 16.0,
         "totals": {
-          "PTS": 117.0,
-          "REB": 59.0,
-          "AST": 47.0,
-          "3PM": 30.0,
+          "PTS": 127.0,
+          "REB": 63.0,
+          "AST": 52.0,
+          "3PM": 31.0,
           "STL": 13.0,
           "BLK": 0.0,
-          "TO": 16.0
+          "TO": 18.0
         },
         "shots": {
-          "FGM": 38.0,
-          "FGA": 113.0,
-          "FTM": 11.0,
-          "FTA": 12.0
+          "FGM": 41.0,
+          "FGA": 118.0,
+          "FTM": 14.0,
+          "FTA": 15.0
         }
       },
       {
@@ -6294,10 +6343,10 @@
       },
       {
         "id": "4066268",
-        "gp": 7.0,
+        "gp": 8.0,
         "totals": {
-          "PTS": 19.0,
-          "REB": 7.0,
+          "PTS": 21.0,
+          "REB": 10.0,
           "AST": 0.0,
           "3PM": 3.0,
           "STL": 0.0,
@@ -6305,48 +6354,48 @@
           "TO": 2.0
         },
         "shots": {
-          "FGM": 7.0,
-          "FGA": 14.0,
+          "FGM": 8.0,
+          "FGA": 15.0,
           "FTM": 2.0,
           "FTA": 2.0
         }
       },
       {
         "id": "4066320",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 355.0,
-          "REB": 71.0,
-          "AST": 57.0,
-          "3PM": 79.0,
-          "STL": 21.0,
-          "BLK": 8.0,
-          "TO": 39.0
+          "PTS": 375.0,
+          "REB": 74.0,
+          "AST": 60.0,
+          "3PM": 82.0,
+          "STL": 22.0,
+          "BLK": 9.0,
+          "TO": 40.0
         },
         "shots": {
-          "FGM": 119.0,
-          "FGA": 275.0,
-          "FTM": 38.0,
-          "FTA": 45.0
+          "FGM": 125.0,
+          "FGA": 291.0,
+          "FTM": 43.0,
+          "FTA": 50.0
         }
       },
       {
         "id": "4066328",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 254.0,
-          "REB": 166.0,
-          "AST": 33.0,
+          "PTS": 268.0,
+          "REB": 175.0,
+          "AST": 37.0,
           "3PM": 3.0,
-          "STL": 15.0,
-          "BLK": 23.0,
-          "TO": 26.0
+          "STL": 16.0,
+          "BLK": 26.0,
+          "TO": 28.0
         },
         "shots": {
-          "FGM": 98.0,
-          "FGA": 152.0,
-          "FTM": 55.0,
-          "FTA": 77.0
+          "FGM": 104.0,
+          "FGA": 162.0,
+          "FTM": 57.0,
+          "FTA": 79.0
         }
       },
       {
@@ -6408,21 +6457,21 @@
       },
       {
         "id": "4066383",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 296.0,
-          "REB": 147.0,
-          "AST": 66.0,
-          "3PM": 33.0,
-          "STL": 20.0,
+          "PTS": 309.0,
+          "REB": 155.0,
+          "AST": 68.0,
+          "3PM": 36.0,
+          "STL": 22.0,
           "BLK": 12.0,
-          "TO": 19.0
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 114.0,
-          "FGA": 238.0,
-          "FTM": 35.0,
-          "FTA": 43.0
+          "FGM": 118.0,
+          "FGA": 248.0,
+          "FTM": 37.0,
+          "FTA": 45.0
         }
       },
       {
@@ -6465,38 +6514,38 @@
       },
       {
         "id": "4066457",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 381.0,
-          "REB": 60.0,
-          "AST": 71.0,
-          "3PM": 40.0,
-          "STL": 15.0,
+          "PTS": 407.0,
+          "REB": 65.0,
+          "AST": 77.0,
+          "3PM": 42.0,
+          "STL": 17.0,
           "BLK": 4.0,
-          "TO": 53.0
+          "TO": 54.0
         },
         "shots": {
-          "FGM": 123.0,
-          "FGA": 255.0,
-          "FTM": 95.0,
-          "FTA": 105.0
+          "FGM": 132.0,
+          "FGA": 273.0,
+          "FTM": 101.0,
+          "FTA": 111.0
         }
       },
       {
         "id": "4066648",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 265.0,
-          "REB": 111.0,
+          "PTS": 272.0,
+          "REB": 113.0,
           "AST": 35.0,
-          "3PM": 42.0,
-          "STL": 15.0,
+          "3PM": 43.0,
+          "STL": 17.0,
           "BLK": 5.0,
           "TO": 26.0
         },
         "shots": {
-          "FGM": 97.0,
-          "FGA": 217.0,
+          "FGM": 100.0,
+          "FGA": 225.0,
           "FTM": 29.0,
           "FTA": 43.0
         }
@@ -6522,19 +6571,19 @@
       },
       {
         "id": "4066757",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 136.0,
+          "PTS": 141.0,
           "REB": 47.0,
-          "AST": 30.0,
-          "3PM": 29.0,
+          "AST": 35.0,
+          "3PM": 30.0,
           "STL": 17.0,
-          "BLK": 3.0,
+          "BLK": 4.0,
           "TO": 6.0
         },
         "shots": {
-          "FGM": 44.0,
-          "FGA": 107.0,
+          "FGM": 46.0,
+          "FGA": 112.0,
           "FTM": 19.0,
           "FTA": 22.0
         }
@@ -6560,38 +6609,38 @@
       },
       {
         "id": "4222252",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 169.0,
-          "REB": 242.0,
+          "PTS": 177.0,
+          "REB": 255.0,
           "AST": 83.0,
           "3PM": 0.0,
-          "STL": 22.0,
-          "BLK": 9.0,
-          "TO": 39.0
+          "STL": 23.0,
+          "BLK": 10.0,
+          "TO": 42.0
         },
         "shots": {
-          "FGM": 73.0,
-          "FGA": 141.0,
+          "FGM": 77.0,
+          "FGA": 148.0,
           "FTM": 23.0,
           "FTA": 31.0
         }
       },
       {
         "id": "4277811",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 212.0,
-          "REB": 40.0,
+          "PTS": 219.0,
+          "REB": 41.0,
           "AST": 49.0,
-          "3PM": 18.0,
-          "STL": 12.0,
+          "3PM": 19.0,
+          "STL": 13.0,
           "BLK": 6.0,
-          "TO": 30.0
+          "TO": 32.0
         },
         "shots": {
-          "FGM": 76.0,
-          "FGA": 173.0,
+          "FGM": 79.0,
+          "FGA": 179.0,
           "FTM": 42.0,
           "FTA": 58.0
         }
@@ -6636,83 +6685,83 @@
       },
       {
         "id": "4277847",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 248.0,
-          "REB": 176.0,
-          "AST": 32.0,
-          "3PM": 19.0,
+          "PTS": 261.0,
+          "REB": 183.0,
+          "AST": 34.0,
+          "3PM": 20.0,
           "STL": 21.0,
-          "BLK": 16.0,
+          "BLK": 17.0,
           "TO": 31.0
         },
         "shots": {
-          "FGM": 89.0,
-          "FGA": 158.0,
-          "FTM": 51.0,
-          "FTA": 70.0
+          "FGM": 93.0,
+          "FGA": 166.0,
+          "FTM": 55.0,
+          "FTA": 75.0
         }
       },
       {
         "id": "4277848",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 114.0,
-          "REB": 73.0,
+          "PTS": 123.0,
+          "REB": 77.0,
           "AST": 10.0,
-          "3PM": 4.0,
+          "3PM": 5.0,
           "STL": 4.0,
-          "BLK": 9.0,
+          "BLK": 10.0,
           "TO": 8.0
         },
         "shots": {
-          "FGM": 44.0,
-          "FGA": 85.0,
+          "FGM": 48.0,
+          "FGA": 92.0,
           "FTM": 22.0,
           "FTA": 32.0
         }
       },
       {
         "id": "4277869",
-        "gp": 15.0,
+        "gp": 16.0,
         "totals": {
           "PTS": 71.0,
           "REB": 19.0,
           "AST": 30.0,
           "3PM": 15.0,
           "STL": 6.0,
-          "BLK": 3.0,
-          "TO": 13.0
+          "BLK": 4.0,
+          "TO": 15.0
         },
         "shots": {
           "FGM": 26.0,
-          "FGA": 56.0,
+          "FGA": 57.0,
           "FTM": 4.0,
           "FTA": 5.0
         }
       },
       {
         "id": "4277905",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 381.0,
-          "REB": 57.0,
-          "AST": 194.0,
-          "3PM": 51.0,
+          "PTS": 396.0,
+          "REB": 59.0,
+          "AST": 206.0,
+          "3PM": 53.0,
           "STL": 29.0,
           "BLK": 2.0,
-          "TO": 60.0
+          "TO": 62.0
         },
         "shots": {
-          "FGM": 105.0,
-          "FGA": 270.0,
-          "FTM": 120.0,
-          "FTA": 140.0
+          "FGM": 109.0,
+          "FGA": 279.0,
+          "FTM": 125.0,
+          "FTA": 147.0
         }
       },
       {
         "id": "4277919",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
           "PTS": 130.0,
           "REB": 105.0,
@@ -6731,21 +6780,21 @@
       },
       {
         "id": "4277922",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
-          "PTS": 12.0,
-          "REB": 17.0,
+          "PTS": 13.0,
+          "REB": 18.0,
           "AST": 5.0,
           "3PM": 0.0,
           "STL": 2.0,
           "BLK": 1.0,
-          "TO": 6.0
+          "TO": 8.0
         },
         "shots": {
           "FGM": 5.0,
           "FGA": 12.0,
-          "FTM": 2.0,
-          "FTA": 2.0
+          "FTM": 3.0,
+          "FTA": 4.0
         }
       },
       {
@@ -6883,21 +6932,21 @@
       },
       {
         "id": "4278073",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 672.0,
-          "REB": 86.0,
-          "AST": 106.0,
-          "3PM": 51.0,
+          "PTS": 695.0,
+          "REB": 91.0,
+          "AST": 119.0,
+          "3PM": 52.0,
           "STL": 18.0,
-          "BLK": 18.0,
-          "TO": 45.0
+          "BLK": 19.0,
+          "TO": 46.0
         },
         "shots": {
-          "FGM": 241.0,
-          "FGA": 508.0,
-          "FTM": 139.0,
-          "FTA": 167.0
+          "FGM": 250.0,
+          "FGA": 529.0,
+          "FTM": 143.0,
+          "FTA": 172.0
         }
       },
       {
@@ -6921,13 +6970,13 @@
       },
       {
         "id": "4278077",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
           "PTS": 27.0,
           "REB": 60.0,
-          "AST": 15.0,
+          "AST": 16.0,
           "3PM": 0.0,
-          "STL": 8.0,
+          "STL": 9.0,
           "BLK": 6.0,
           "TO": 9.0
         },
@@ -7016,11 +7065,11 @@
       },
       {
         "id": "4278402",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
           "PTS": 138.0,
-          "REB": 76.0,
-          "AST": 49.0,
+          "REB": 80.0,
+          "AST": 50.0,
           "3PM": 30.0,
           "STL": 21.0,
           "BLK": 1.0,
@@ -7028,7 +7077,7 @@
         },
         "shots": {
           "FGM": 49.0,
-          "FGA": 122.0,
+          "FGA": 126.0,
           "FTM": 10.0,
           "FTA": 12.0
         }
@@ -7054,7 +7103,7 @@
       },
       {
         "id": "4278572",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
           "PTS": 74.0,
           "REB": 43.0,
@@ -7073,40 +7122,40 @@
       },
       {
         "id": "4278580",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 193.0,
-          "REB": 93.0,
+          "PTS": 199.0,
+          "REB": 99.0,
           "AST": 35.0,
-          "3PM": 28.0,
+          "3PM": 29.0,
           "STL": 17.0,
-          "BLK": 12.0,
-          "TO": 19.0
+          "BLK": 13.0,
+          "TO": 20.0
         },
         "shots": {
-          "FGM": 70.0,
-          "FGA": 162.0,
-          "FTM": 25.0,
-          "FTA": 31.0
+          "FGM": 72.0,
+          "FGA": 167.0,
+          "FTM": 26.0,
+          "FTA": 33.0
         }
       },
       {
         "id": "4278585",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 215.0,
-          "REB": 69.0,
-          "AST": 75.0,
-          "3PM": 45.0,
-          "STL": 29.0,
+          "PTS": 227.0,
+          "REB": 75.0,
+          "AST": 83.0,
+          "3PM": 48.0,
+          "STL": 31.0,
           "BLK": 2.0,
-          "TO": 34.0
+          "TO": 36.0
         },
         "shots": {
-          "FGM": 77.0,
-          "FGA": 185.0,
-          "FTM": 16.0,
-          "FTA": 22.0
+          "FGM": 81.0,
+          "FGA": 193.0,
+          "FTM": 17.0,
+          "FTA": 23.0
         }
       },
       {
@@ -7130,19 +7179,19 @@
       },
       {
         "id": "4279318",
-        "gp": 14.0,
+        "gp": 15.0,
         "totals": {
-          "PTS": 42.0,
-          "REB": 14.0,
+          "PTS": 45.0,
+          "REB": 15.0,
           "AST": 5.0,
-          "3PM": 8.0,
+          "3PM": 9.0,
           "STL": 4.0,
           "BLK": 1.0,
           "TO": 4.0
         },
         "shots": {
-          "FGM": 14.0,
-          "FGA": 37.0,
+          "FGM": 15.0,
+          "FGA": 40.0,
           "FTM": 6.0,
           "FTA": 10.0
         }
@@ -7187,11 +7236,11 @@
       },
       {
         "id": "4280245",
-        "gp": 8.0,
+        "gp": 9.0,
         "totals": {
           "PTS": 19.0,
-          "REB": 3.0,
-          "AST": 10.0,
+          "REB": 4.0,
+          "AST": 11.0,
           "3PM": 1.0,
           "STL": 1.0,
           "BLK": 0.0,
@@ -7199,28 +7248,28 @@
         },
         "shots": {
           "FGM": 7.0,
-          "FGA": 8.0,
+          "FGA": 11.0,
           "FTM": 4.0,
           "FTA": 4.0
         }
       },
       {
         "id": "4348700",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 82.0,
-          "REB": 83.0,
-          "AST": 14.0,
+          "PTS": 90.0,
+          "REB": 92.0,
+          "AST": 15.0,
           "3PM": 0.0,
           "STL": 5.0,
-          "BLK": 17.0,
-          "TO": 11.0
+          "BLK": 20.0,
+          "TO": 12.0
         },
         "shots": {
-          "FGM": 33.0,
-          "FGA": 49.0,
-          "FTM": 16.0,
-          "FTA": 26.0
+          "FGM": 36.0,
+          "FGA": 54.0,
+          "FTM": 18.0,
+          "FTA": 30.0
         }
       },
       {
@@ -7339,10 +7388,10 @@
       },
       {
         "id": "4395650",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
-          "PTS": 69.0,
-          "REB": 51.0,
+          "PTS": 73.0,
+          "REB": 52.0,
           "AST": 25.0,
           "3PM": 18.0,
           "STL": 24.0,
@@ -7350,8 +7399,8 @@
           "TO": 5.0
         },
         "shots": {
-          "FGM": 25.0,
-          "FGA": 65.0,
+          "FGM": 27.0,
+          "FGA": 68.0,
           "FTM": 1.0,
           "FTA": 2.0
         }
@@ -7453,40 +7502,40 @@
       },
       {
         "id": "4395725",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 459.0,
-          "REB": 91.0,
-          "AST": 99.0,
-          "3PM": 60.0,
+          "PTS": 479.0,
+          "REB": 95.0,
+          "AST": 102.0,
+          "3PM": 64.0,
           "STL": 21.0,
-          "BLK": 4.0,
-          "TO": 55.0
+          "BLK": 5.0,
+          "TO": 57.0
         },
         "shots": {
-          "FGM": 158.0,
-          "FGA": 342.0,
+          "FGM": 166.0,
+          "FGA": 361.0,
           "FTM": 83.0,
           "FTA": 98.0
         }
       },
       {
         "id": "4396907",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 417.0,
-          "REB": 45.0,
-          "AST": 141.0,
-          "3PM": 53.0,
-          "STL": 13.0,
+          "PTS": 433.0,
+          "REB": 46.0,
+          "AST": 148.0,
+          "3PM": 54.0,
+          "STL": 14.0,
           "BLK": 5.0,
-          "TO": 78.0
+          "TO": 86.0
         },
         "shots": {
-          "FGM": 146.0,
-          "FGA": 317.0,
-          "FTM": 72.0,
-          "FTA": 83.0
+          "FGM": 152.0,
+          "FGA": 329.0,
+          "FTM": 75.0,
+          "FTA": 86.0
         }
       },
       {
@@ -7548,40 +7597,40 @@
       },
       {
         "id": "4397002",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 420.0,
-          "REB": 97.0,
-          "AST": 83.0,
-          "3PM": 51.0,
+          "PTS": 430.0,
+          "REB": 99.0,
+          "AST": 86.0,
+          "3PM": 53.0,
           "STL": 32.0,
           "BLK": 7.0,
-          "TO": 51.0
+          "TO": 55.0
         },
         "shots": {
-          "FGM": 164.0,
-          "FGA": 321.0,
-          "FTM": 41.0,
-          "FTA": 48.0
+          "FGM": 167.0,
+          "FGA": 330.0,
+          "FTM": 43.0,
+          "FTA": 50.0
         }
       },
       {
         "id": "4397014",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 235.0,
-          "REB": 59.0,
-          "AST": 60.0,
-          "3PM": 35.0,
+          "PTS": 249.0,
+          "REB": 60.0,
+          "AST": 62.0,
+          "3PM": 37.0,
           "STL": 14.0,
           "BLK": 6.0,
-          "TO": 32.0
+          "TO": 33.0
         },
         "shots": {
-          "FGM": 74.0,
-          "FGA": 164.0,
-          "FTM": 52.0,
-          "FTA": 67.0
+          "FGM": 79.0,
+          "FGA": 171.0,
+          "FTM": 54.0,
+          "FTA": 69.0
         }
       },
       {
@@ -7624,21 +7673,21 @@
       },
       {
         "id": "4397077",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 173.0,
-          "REB": 127.0,
-          "AST": 31.0,
+          "PTS": 191.0,
+          "REB": 136.0,
+          "AST": 33.0,
           "3PM": 0.0,
-          "STL": 16.0,
-          "BLK": 20.0,
-          "TO": 24.0
+          "STL": 17.0,
+          "BLK": 22.0,
+          "TO": 25.0
         },
         "shots": {
-          "FGM": 65.0,
-          "FGA": 101.0,
-          "FTM": 43.0,
-          "FTA": 59.0
+          "FGM": 72.0,
+          "FGA": 110.0,
+          "FTM": 47.0,
+          "FTA": 64.0
         }
       },
       {
@@ -7662,21 +7711,21 @@
       },
       {
         "id": "4397140",
-        "gp": 1.0,
+        "gp": 2.0,
         "totals": {
-          "PTS": 0.0,
-          "REB": 5.0,
-          "AST": 3.0,
+          "PTS": 5.0,
+          "REB": 9.0,
+          "AST": 5.0,
           "3PM": 0.0,
           "STL": 0.0,
           "BLK": 0.0,
-          "TO": 0.0
+          "TO": 1.0
         },
         "shots": {
-          "FGM": 0.0,
-          "FGA": 5.0,
-          "FTM": 0.0,
-          "FTA": 0.0
+          "FGM": 2.0,
+          "FGA": 9.0,
+          "FTM": 1.0,
+          "FTA": 2.0
         }
       },
       {
@@ -7738,19 +7787,19 @@
       },
       {
         "id": "4397233",
-        "gp": 6.0,
+        "gp": 7.0,
         "totals": {
-          "PTS": 34.0,
-          "REB": 18.0,
+          "PTS": 39.0,
+          "REB": 20.0,
           "AST": 12.0,
-          "3PM": 5.0,
+          "3PM": 6.0,
           "STL": 0.0,
-          "BLK": 1.0,
-          "TO": 4.0
+          "BLK": 2.0,
+          "TO": 5.0
         },
         "shots": {
-          "FGM": 12.0,
-          "FGA": 25.0,
+          "FGM": 14.0,
+          "FGA": 29.0,
           "FTM": 5.0,
           "FTA": 6.0
         }
@@ -7814,21 +7863,21 @@
       },
       {
         "id": "4397475",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 132.0,
-          "REB": 30.0,
-          "AST": 26.0,
-          "3PM": 39.0,
+          "PTS": 145.0,
+          "REB": 32.0,
+          "AST": 27.0,
+          "3PM": 43.0,
           "STL": 2.0,
           "BLK": 2.0,
-          "TO": 11.0
+          "TO": 12.0
         },
         "shots": {
-          "FGM": 44.0,
-          "FGA": 100.0,
-          "FTM": 5.0,
-          "FTA": 5.0
+          "FGM": 48.0,
+          "FGA": 107.0,
+          "FTM": 6.0,
+          "FTA": 6.0
         }
       },
       {
@@ -8004,21 +8053,21 @@
       },
       {
         "id": "4431679",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 173.0,
-          "REB": 98.0,
-          "AST": 20.0,
+          "PTS": 182.0,
+          "REB": 103.0,
+          "AST": 22.0,
           "3PM": 6.0,
-          "STL": 19.0,
-          "BLK": 13.0,
-          "TO": 18.0
+          "STL": 20.0,
+          "BLK": 14.0,
+          "TO": 19.0
         },
         "shots": {
-          "FGM": 70.0,
-          "FGA": 134.0,
-          "FTM": 27.0,
-          "FTA": 44.0
+          "FGM": 74.0,
+          "FGA": 143.0,
+          "FTM": 28.0,
+          "FTA": 47.0
         }
       },
       {
@@ -8156,19 +8205,19 @@
       },
       {
         "id": "4431767",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 259.0,
-          "REB": 89.0,
-          "AST": 50.0,
-          "3PM": 32.0,
-          "STL": 35.0,
-          "BLK": 7.0,
+          "PTS": 266.0,
+          "REB": 91.0,
+          "AST": 52.0,
+          "3PM": 33.0,
+          "STL": 36.0,
+          "BLK": 8.0,
           "TO": 21.0
         },
         "shots": {
-          "FGM": 99.0,
-          "FGA": 194.0,
+          "FGM": 102.0,
+          "FGA": 203.0,
           "FTM": 29.0,
           "FTA": 34.0
         }
@@ -8232,19 +8281,19 @@
       },
       {
         "id": "4431823",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 132.0,
-          "REB": 28.0,
-          "AST": 19.0,
-          "3PM": 35.0,
+          "PTS": 135.0,
+          "REB": 31.0,
+          "AST": 21.0,
+          "3PM": 36.0,
           "STL": 12.0,
           "BLK": 5.0,
           "TO": 6.0
         },
         "shots": {
-          "FGM": 45.0,
-          "FGA": 107.0,
+          "FGM": 46.0,
+          "FGA": 114.0,
           "FTM": 7.0,
           "FTA": 9.0
         }
@@ -8327,21 +8376,21 @@
       },
       {
         "id": "4432165",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
-          "PTS": 104.0,
-          "REB": 63.0,
-          "AST": 58.0,
-          "3PM": 17.0,
-          "STL": 17.0,
-          "BLK": 4.0,
-          "TO": 36.0
+          "PTS": 117.0,
+          "REB": 68.0,
+          "AST": 59.0,
+          "3PM": 18.0,
+          "STL": 19.0,
+          "BLK": 5.0,
+          "TO": 38.0
         },
         "shots": {
-          "FGM": 37.0,
-          "FGA": 109.0,
-          "FTM": 13.0,
-          "FTA": 19.0
+          "FGM": 42.0,
+          "FGA": 118.0,
+          "FTM": 15.0,
+          "FTA": 21.0
         }
       },
       {
@@ -8365,76 +8414,76 @@
       },
       {
         "id": "4432170",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 156.0,
-          "REB": 94.0,
-          "AST": 32.0,
+          "PTS": 166.0,
+          "REB": 98.0,
+          "AST": 33.0,
           "3PM": 3.0,
-          "STL": 20.0,
-          "BLK": 18.0,
+          "STL": 22.0,
+          "BLK": 19.0,
           "TO": 24.0
         },
         "shots": {
-          "FGM": 68.0,
-          "FGA": 110.0,
+          "FGM": 73.0,
+          "FGA": 116.0,
           "FTM": 17.0,
           "FTA": 27.0
         }
       },
       {
         "id": "4432174",
-        "gp": 2.0,
+        "gp": 3.0,
         "totals": {
-          "PTS": 22.0,
-          "REB": 1.0,
-          "AST": 4.0,
-          "3PM": 3.0,
+          "PTS": 26.0,
+          "REB": 3.0,
+          "AST": 7.0,
+          "3PM": 4.0,
           "STL": 2.0,
-          "BLK": 0.0,
+          "BLK": 1.0,
           "TO": 2.0
         },
         "shots": {
-          "FGM": 8.0,
-          "FGA": 18.0,
-          "FTM": 3.0,
-          "FTA": 3.0
+          "FGM": 9.0,
+          "FGA": 24.0,
+          "FTM": 4.0,
+          "FTA": 5.0
         }
       },
       {
         "id": "4432181",
-        "gp": 4.0,
+        "gp": 5.0,
         "totals": {
-          "PTS": 37.0,
-          "REB": 9.0,
-          "AST": 9.0,
-          "3PM": 6.0,
+          "PTS": 44.0,
+          "REB": 15.0,
+          "AST": 11.0,
+          "3PM": 8.0,
           "STL": 2.0,
           "BLK": 0.0,
           "TO": 2.0
         },
         "shots": {
-          "FGM": 10.0,
-          "FGA": 32.0,
-          "FTM": 11.0,
-          "FTA": 13.0
+          "FGM": 12.0,
+          "FGA": 39.0,
+          "FTM": 12.0,
+          "FTA": 15.0
         }
       },
       {
         "id": "4432185",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
           "PTS": 57.0,
-          "REB": 63.0,
-          "AST": 8.0,
+          "REB": 65.0,
+          "AST": 9.0,
           "3PM": 9.0,
-          "STL": 9.0,
-          "BLK": 3.0,
-          "TO": 4.0
+          "STL": 11.0,
+          "BLK": 4.0,
+          "TO": 5.0
         },
         "shots": {
           "FGM": 21.0,
-          "FGA": 65.0,
+          "FGA": 69.0,
           "FTM": 6.0,
           "FTA": 10.0
         }
@@ -8593,21 +8642,21 @@
       },
       {
         "id": "4432639",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 341.0,
-          "REB": 137.0,
-          "AST": 42.0,
-          "3PM": 52.0,
-          "STL": 14.0,
+          "PTS": 361.0,
+          "REB": 143.0,
+          "AST": 45.0,
+          "3PM": 53.0,
+          "STL": 16.0,
           "BLK": 19.0,
-          "TO": 20.0
+          "TO": 23.0
         },
         "shots": {
-          "FGM": 120.0,
-          "FGA": 246.0,
-          "FTM": 49.0,
-          "FTA": 58.0
+          "FGM": 127.0,
+          "FGA": 261.0,
+          "FTM": 54.0,
+          "FTA": 64.0
         }
       },
       {
@@ -8631,10 +8680,10 @@
       },
       {
         "id": "4432808",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
           "PTS": 43.0,
-          "REB": 44.0,
+          "REB": 45.0,
           "AST": 3.0,
           "3PM": 0.0,
           "STL": 3.0,
@@ -8783,40 +8832,40 @@
       },
       {
         "id": "4432847",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 269.0,
-          "REB": 65.0,
-          "AST": 59.0,
-          "3PM": 29.0,
-          "STL": 9.0,
+          "PTS": 287.0,
+          "REB": 67.0,
+          "AST": 64.0,
+          "3PM": 31.0,
+          "STL": 12.0,
           "BLK": 1.0,
-          "TO": 31.0
+          "TO": 34.0
         },
         "shots": {
-          "FGM": 88.0,
-          "FGA": 180.0,
-          "FTM": 64.0,
-          "FTA": 82.0
+          "FGM": 94.0,
+          "FGA": 195.0,
+          "FTM": 68.0,
+          "FTA": 88.0
         }
       },
       {
         "id": "4432848",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 293.0,
-          "REB": 105.0,
-          "AST": 61.0,
-          "3PM": 34.0,
+          "PTS": 312.0,
+          "REB": 113.0,
+          "AST": 64.0,
+          "3PM": 35.0,
           "STL": 14.0,
           "BLK": 2.0,
-          "TO": 36.0
+          "TO": 39.0
         },
         "shots": {
-          "FGM": 108.0,
-          "FGA": 236.0,
-          "FTM": 43.0,
-          "FTA": 58.0
+          "FGM": 114.0,
+          "FGA": 247.0,
+          "FTM": 49.0,
+          "FTA": 66.0
         }
       },
       {
@@ -8897,38 +8946,38 @@
       },
       {
         "id": "4433136",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 280.0,
-          "REB": 234.0,
-          "AST": 36.0,
+          "PTS": 286.0,
+          "REB": 245.0,
+          "AST": 42.0,
           "3PM": 1.0,
-          "STL": 22.0,
-          "BLK": 42.0,
-          "TO": 33.0
+          "STL": 23.0,
+          "BLK": 44.0,
+          "TO": 36.0
         },
         "shots": {
-          "FGM": 117.0,
-          "FGA": 179.0,
+          "FGM": 120.0,
+          "FGA": 184.0,
           "FTM": 45.0,
           "FTA": 76.0
         }
       },
       {
         "id": "4433137",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 169.0,
-          "REB": 50.0,
-          "AST": 29.0,
-          "3PM": 31.0,
+          "PTS": 186.0,
+          "REB": 53.0,
+          "AST": 31.0,
+          "3PM": 36.0,
           "STL": 21.0,
-          "BLK": 2.0,
+          "BLK": 3.0,
           "TO": 10.0
         },
         "shots": {
-          "FGM": 59.0,
-          "FGA": 114.0,
+          "FGM": 65.0,
+          "FGA": 123.0,
           "FTM": 20.0,
           "FTA": 26.0
         }
@@ -8992,10 +9041,10 @@
       },
       {
         "id": "4433174",
-        "gp": 14.0,
+        "gp": 15.0,
         "totals": {
           "PTS": 52.0,
-          "REB": 71.0,
+          "REB": 72.0,
           "AST": 12.0,
           "3PM": 0.0,
           "STL": 6.0,
@@ -9030,21 +9079,21 @@
       },
       {
         "id": "4433192",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 223.0,
-          "REB": 129.0,
+          "PTS": 231.0,
+          "REB": 135.0,
           "AST": 38.0,
-          "3PM": 23.0,
+          "3PM": 24.0,
           "STL": 20.0,
-          "BLK": 19.0,
-          "TO": 30.0
+          "BLK": 20.0,
+          "TO": 33.0
         },
         "shots": {
-          "FGM": 87.0,
-          "FGA": 188.0,
-          "FTM": 26.0,
-          "FTA": 29.0
+          "FGM": 90.0,
+          "FGA": 192.0,
+          "FTM": 27.0,
+          "FTA": 31.0
         }
       },
       {
@@ -9068,21 +9117,21 @@
       },
       {
         "id": "4433247",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 303.0,
-          "REB": 124.0,
-          "AST": 61.0,
-          "3PM": 34.0,
-          "STL": 22.0,
+          "PTS": 324.0,
+          "REB": 129.0,
+          "AST": 64.0,
+          "3PM": 35.0,
+          "STL": 24.0,
           "BLK": 15.0,
-          "TO": 41.0
+          "TO": 42.0
         },
         "shots": {
-          "FGM": 109.0,
-          "FGA": 244.0,
-          "FTM": 51.0,
-          "FTA": 77.0
+          "FGM": 116.0,
+          "FGA": 261.0,
+          "FTM": 57.0,
+          "FTA": 87.0
         }
       },
       {
@@ -9220,40 +9269,40 @@
       },
       {
         "id": "4433627",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 461.0,
-          "REB": 86.0,
-          "AST": 139.0,
-          "3PM": 53.0,
+          "PTS": 483.0,
+          "REB": 91.0,
+          "AST": 146.0,
+          "3PM": 54.0,
           "STL": 22.0,
           "BLK": 5.0,
-          "TO": 79.0
+          "TO": 82.0
         },
         "shots": {
-          "FGM": 149.0,
-          "FGA": 335.0,
-          "FTM": 110.0,
-          "FTA": 133.0
+          "FGM": 153.0,
+          "FGA": 345.0,
+          "FTM": 123.0,
+          "FTA": 147.0
         }
       },
       {
         "id": "4433629",
-        "gp": 7.0,
+        "gp": 8.0,
         "totals": {
-          "PTS": 26.0,
-          "REB": 6.0,
-          "AST": 17.0,
-          "3PM": 1.0,
+          "PTS": 37.0,
+          "REB": 7.0,
+          "AST": 20.0,
+          "3PM": 2.0,
           "STL": 1.0,
           "BLK": 1.0,
-          "TO": 9.0
+          "TO": 10.0
         },
         "shots": {
-          "FGM": 11.0,
-          "FGA": 30.0,
+          "FGM": 16.0,
+          "FGA": 36.0,
           "FTM": 3.0,
-          "FTA": 3.0
+          "FTA": 4.0
         }
       },
       {
@@ -9296,21 +9345,21 @@
       },
       {
         "id": "4566434",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 492.0,
-          "REB": 141.0,
-          "AST": 157.0,
-          "3PM": 23.0,
-          "STL": 22.0,
-          "BLK": 7.0,
-          "TO": 71.0
+          "PTS": 529.0,
+          "REB": 148.0,
+          "AST": 164.0,
+          "3PM": 25.0,
+          "STL": 23.0,
+          "BLK": 8.0,
+          "TO": 75.0
         },
         "shots": {
-          "FGM": 183.0,
-          "FGA": 393.0,
-          "FTM": 103.0,
-          "FTA": 122.0
+          "FGM": 197.0,
+          "FGA": 414.0,
+          "FTM": 110.0,
+          "FTA": 130.0
         }
       },
       {
@@ -9353,21 +9402,21 @@
       },
       {
         "id": "4576087",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 205.0,
-          "REB": 81.0,
+          "PTS": 223.0,
+          "REB": 85.0,
           "AST": 44.0,
-          "3PM": 22.0,
-          "STL": 13.0,
+          "3PM": 26.0,
+          "STL": 17.0,
           "BLK": 30.0,
-          "TO": 31.0
+          "TO": 32.0
         },
         "shots": {
-          "FGM": 77.0,
-          "FGA": 184.0,
+          "FGM": 84.0,
+          "FGA": 197.0,
           "FTM": 29.0,
-          "FTA": 45.0
+          "FTA": 47.0
         }
       },
       {
@@ -9391,21 +9440,21 @@
       },
       {
         "id": "4591725",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 242.0,
-          "REB": 93.0,
-          "AST": 90.0,
-          "3PM": 39.0,
-          "STL": 23.0,
+          "PTS": 254.0,
+          "REB": 98.0,
+          "AST": 95.0,
+          "3PM": 41.0,
+          "STL": 25.0,
           "BLK": 7.0,
-          "TO": 49.0
+          "TO": 50.0
         },
         "shots": {
-          "FGM": 90.0,
-          "FGA": 229.0,
-          "FTM": 23.0,
-          "FTA": 32.0
+          "FGM": 94.0,
+          "FGA": 242.0,
+          "FTM": 25.0,
+          "FTA": 34.0
         }
       },
       {
@@ -9467,40 +9516,40 @@
       },
       {
         "id": "4592492",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 263.0,
-          "REB": 40.0,
-          "AST": 75.0,
-          "3PM": 52.0,
-          "STL": 18.0,
-          "BLK": 7.0,
-          "TO": 28.0
+          "PTS": 280.0,
+          "REB": 45.0,
+          "AST": 79.0,
+          "3PM": 55.0,
+          "STL": 20.0,
+          "BLK": 8.0,
+          "TO": 32.0
         },
         "shots": {
-          "FGM": 90.0,
-          "FGA": 193.0,
-          "FTM": 31.0,
-          "FTA": 39.0
+          "FGM": 96.0,
+          "FGA": 205.0,
+          "FTM": 33.0,
+          "FTA": 41.0
         }
       },
       {
         "id": "4592691",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 130.0,
-          "REB": 95.0,
-          "AST": 40.0,
-          "3PM": 20.0,
+          "PTS": 141.0,
+          "REB": 97.0,
+          "AST": 41.0,
+          "3PM": 22.0,
           "STL": 24.0,
           "BLK": 13.0,
           "TO": 22.0
         },
         "shots": {
-          "FGM": 48.0,
-          "FGA": 107.0,
-          "FTM": 14.0,
-          "FTA": 23.0
+          "FGM": 52.0,
+          "FGA": 116.0,
+          "FTM": 15.0,
+          "FTA": 25.0
         }
       },
       {
@@ -9543,7 +9592,7 @@
       },
       {
         "id": "4592857",
-        "gp": 13.0,
+        "gp": 14.0,
         "totals": {
           "PTS": 31.0,
           "REB": 15.0,
@@ -9555,17 +9604,17 @@
         },
         "shots": {
           "FGM": 11.0,
-          "FGA": 19.0,
+          "FGA": 20.0,
           "FTM": 4.0,
           "FTA": 4.0
         }
       },
       {
         "id": "4592979",
-        "gp": 8.0,
+        "gp": 9.0,
         "totals": {
-          "PTS": 28.0,
-          "REB": 11.0,
+          "PTS": 31.0,
+          "REB": 12.0,
           "AST": 9.0,
           "3PM": 1.0,
           "STL": 0.0,
@@ -9573,10 +9622,10 @@
           "TO": 3.0
         },
         "shots": {
-          "FGM": 10.0,
-          "FGA": 18.0,
-          "FTM": 7.0,
-          "FTA": 8.0
+          "FGM": 11.0,
+          "FGA": 21.0,
+          "FTM": 8.0,
+          "FTA": 10.0
         }
       },
       {
@@ -9733,19 +9782,19 @@
       },
       {
         "id": "4594327",
-        "gp": 14.0,
+        "gp": 15.0,
         "totals": {
-          "PTS": 151.0,
-          "REB": 63.0,
-          "AST": 22.0,
-          "3PM": 13.0,
-          "STL": 12.0,
-          "BLK": 9.0,
-          "TO": 18.0
+          "PTS": 168.0,
+          "REB": 69.0,
+          "AST": 24.0,
+          "3PM": 18.0,
+          "STL": 13.0,
+          "BLK": 10.0,
+          "TO": 19.0
         },
         "shots": {
-          "FGM": 61.0,
-          "FGA": 149.0,
+          "FGM": 67.0,
+          "FGA": 161.0,
           "FTM": 16.0,
           "FTA": 22.0
         }
@@ -9809,19 +9858,19 @@
       },
       {
         "id": "4601023",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 121.0,
-          "REB": 96.0,
-          "AST": 62.0,
+          "PTS": 125.0,
+          "REB": 99.0,
+          "AST": 65.0,
           "3PM": 0.0,
-          "STL": 11.0,
+          "STL": 13.0,
           "BLK": 13.0,
-          "TO": 27.0
+          "TO": 30.0
         },
         "shots": {
-          "FGM": 51.0,
-          "FGA": 85.0,
+          "FGM": 53.0,
+          "FGA": 90.0,
           "FTM": 19.0,
           "FTA": 45.0
         }
@@ -10018,19 +10067,19 @@
       },
       {
         "id": "4683747",
-        "gp": 13.0,
+        "gp": 14.0,
         "totals": {
-          "PTS": 100.0,
-          "REB": 48.0,
+          "PTS": 103.0,
+          "REB": 49.0,
           "AST": 32.0,
-          "3PM": 17.0,
-          "STL": 8.0,
+          "3PM": 18.0,
+          "STL": 9.0,
           "BLK": 4.0,
-          "TO": 16.0
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 37.0,
-          "FGA": 102.0,
+          "FGM": 38.0,
+          "FGA": 106.0,
           "FTM": 9.0,
           "FTA": 11.0
         }
@@ -10056,21 +10105,21 @@
       },
       {
         "id": "4683766",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 103.0,
-          "REB": 49.0,
-          "AST": 64.0,
-          "3PM": 7.0,
+          "PTS": 114.0,
+          "REB": 53.0,
+          "AST": 69.0,
+          "3PM": 9.0,
           "STL": 6.0,
           "BLK": 1.0,
           "TO": 29.0
         },
         "shots": {
-          "FGM": 35.0,
-          "FGA": 79.0,
-          "FTM": 26.0,
-          "FTA": 45.0
+          "FGM": 39.0,
+          "FGA": 84.0,
+          "FTM": 27.0,
+          "FTA": 47.0
         }
       },
       {
@@ -10113,21 +10162,21 @@
       },
       {
         "id": "4683778",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 306.0,
-          "REB": 70.0,
-          "AST": 34.0,
-          "3PM": 47.0,
-          "STL": 17.0,
+          "PTS": 327.0,
+          "REB": 73.0,
+          "AST": 37.0,
+          "3PM": 51.0,
+          "STL": 19.0,
           "BLK": 6.0,
           "TO": 31.0
         },
         "shots": {
-          "FGM": 113.0,
-          "FGA": 275.0,
-          "FTM": 33.0,
-          "FTA": 43.0
+          "FGM": 119.0,
+          "FGA": 287.0,
+          "FTM": 38.0,
+          "FTA": 48.0
         }
       },
       {
@@ -10227,21 +10276,21 @@
       },
       {
         "id": "4684740",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 356.0,
-          "REB": 140.0,
-          "AST": 67.0,
+          "PTS": 367.0,
+          "REB": 147.0,
+          "AST": 71.0,
           "3PM": 9.0,
-          "STL": 20.0,
+          "STL": 21.0,
           "BLK": 14.0,
           "TO": 37.0
         },
         "shots": {
-          "FGM": 140.0,
-          "FGA": 241.0,
-          "FTM": 67.0,
-          "FTA": 96.0
+          "FGM": 144.0,
+          "FGA": 249.0,
+          "FTM": 70.0,
+          "FTA": 100.0
         }
       },
       {
@@ -10265,21 +10314,21 @@
       },
       {
         "id": "4684793",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 68.0,
-          "REB": 55.0,
+          "PTS": 78.0,
+          "REB": 62.0,
           "AST": 17.0,
-          "3PM": 4.0,
+          "3PM": 5.0,
           "STL": 6.0,
           "BLK": 2.0,
           "TO": 17.0
         },
         "shots": {
-          "FGM": 27.0,
-          "FGA": 61.0,
-          "FTM": 10.0,
-          "FTA": 21.0
+          "FGM": 31.0,
+          "FGA": 69.0,
+          "FTM": 11.0,
+          "FTA": 23.0
         }
       },
       {
@@ -10322,19 +10371,19 @@
       },
       {
         "id": "4698719",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 111.0,
-          "REB": 93.0,
+          "PTS": 116.0,
+          "REB": 95.0,
           "AST": 5.0,
-          "3PM": 13.0,
-          "STL": 7.0,
+          "3PM": 14.0,
+          "STL": 8.0,
           "BLK": 12.0,
           "TO": 11.0
         },
         "shots": {
-          "FGM": 45.0,
-          "FGA": 80.0,
+          "FGM": 47.0,
+          "FGA": 83.0,
           "FTM": 8.0,
           "FTA": 15.0
         }
@@ -10417,7 +10466,7 @@
       },
       {
         "id": "4701233",
-        "gp": 15.0,
+        "gp": 16.0,
         "totals": {
           "PTS": 27.0,
           "REB": 33.0,
@@ -10436,11 +10485,11 @@
       },
       {
         "id": "4702099",
-        "gp": 1.0,
+        "gp": 2.0,
         "totals": {
           "PTS": 3.0,
           "REB": 0.0,
-          "AST": 0.0,
+          "AST": 1.0,
           "3PM": 1.0,
           "STL": 0.0,
           "BLK": 0.0,
@@ -10493,38 +10542,38 @@
       },
       {
         "id": "4702352",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 132.0,
-          "REB": 47.0,
+          "PTS": 134.0,
+          "REB": 48.0,
           "AST": 39.0,
           "3PM": 24.0,
           "STL": 15.0,
           "BLK": 3.0,
-          "TO": 20.0
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 44.0,
-          "FGA": 117.0,
+          "FGM": 45.0,
+          "FGA": 118.0,
           "FTM": 20.0,
           "FTA": 20.0
         }
       },
       {
         "id": "4702382",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 267.0,
-          "REB": 70.0,
-          "AST": 28.0,
-          "3PM": 65.0,
+          "PTS": 281.0,
+          "REB": 73.0,
+          "AST": 29.0,
+          "3PM": 69.0,
           "STL": 8.0,
           "BLK": 5.0,
-          "TO": 20.0
+          "TO": 21.0
         },
         "shots": {
-          "FGM": 96.0,
-          "FGA": 195.0,
+          "FGM": 101.0,
+          "FGA": 205.0,
           "FTM": 10.0,
           "FTA": 14.0
         }
@@ -10702,19 +10751,19 @@
       },
       {
         "id": "4711272",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 173.0,
-          "REB": 33.0,
-          "AST": 49.0,
-          "3PM": 40.0,
-          "STL": 21.0,
+          "PTS": 191.0,
+          "REB": 35.0,
+          "AST": 52.0,
+          "3PM": 44.0,
+          "STL": 24.0,
           "BLK": 5.0,
-          "TO": 18.0
+          "TO": 19.0
         },
         "shots": {
-          "FGM": 61.0,
-          "FGA": 153.0,
+          "FGM": 68.0,
+          "FGA": 162.0,
           "FTM": 11.0,
           "FTA": 13.0
         }
@@ -10759,21 +10808,21 @@
       },
       {
         "id": "4712849",
-        "gp": 16.0,
+        "gp": 17.0,
         "totals": {
-          "PTS": 232.0,
-          "REB": 80.0,
-          "AST": 85.0,
+          "PTS": 240.0,
+          "REB": 88.0,
+          "AST": 88.0,
           "3PM": 27.0,
-          "STL": 25.0,
-          "BLK": 12.0,
-          "TO": 51.0
+          "STL": 28.0,
+          "BLK": 13.0,
+          "TO": 52.0
         },
         "shots": {
-          "FGM": 78.0,
-          "FGA": 183.0,
-          "FTM": 49.0,
-          "FTA": 69.0
+          "FGM": 79.0,
+          "FGA": 187.0,
+          "FTM": 55.0,
+          "FTA": 75.0
         }
       },
       {
@@ -10873,7 +10922,7 @@
       },
       {
         "id": "4838721",
-        "gp": 2.0,
+        "gp": 3.0,
         "totals": {
           "PTS": 5.0,
           "REB": 0.0,
@@ -10885,7 +10934,7 @@
         },
         "shots": {
           "FGM": 2.0,
-          "FGA": 4.0,
+          "FGA": 5.0,
           "FTM": 0.0,
           "FTA": 0.0
         }
@@ -11063,21 +11112,21 @@
       },
       {
         "id": "4871144",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 441.0,
-          "REB": 178.0,
-          "AST": 143.0,
-          "3PM": 20.0,
-          "STL": 17.0,
+          "PTS": 476.0,
+          "REB": 190.0,
+          "AST": 151.0,
+          "3PM": 21.0,
+          "STL": 18.0,
           "BLK": 18.0,
-          "TO": 52.0
+          "TO": 55.0
         },
         "shots": {
-          "FGM": 165.0,
-          "FGA": 297.0,
-          "FTM": 91.0,
-          "FTA": 127.0
+          "FGM": 180.0,
+          "FGA": 322.0,
+          "FTM": 95.0,
+          "FTA": 131.0
         }
       },
       {
@@ -11120,21 +11169,21 @@
       },
       {
         "id": "4873138",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 318.0,
-          "REB": 140.0,
-          "AST": 47.0,
-          "3PM": 38.0,
-          "STL": 25.0,
-          "BLK": 22.0,
+          "PTS": 341.0,
+          "REB": 145.0,
+          "AST": 49.0,
+          "3PM": 40.0,
+          "STL": 26.0,
+          "BLK": 24.0,
           "TO": 45.0
         },
         "shots": {
-          "FGM": 127.0,
-          "FGA": 278.0,
-          "FTM": 26.0,
-          "FTA": 33.0
+          "FGM": 137.0,
+          "FGA": 295.0,
+          "FTM": 27.0,
+          "FTA": 34.0
         }
       },
       {
@@ -11177,38 +11226,38 @@
       },
       {
         "id": "4888725",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 94.0,
-          "REB": 81.0,
-          "AST": 23.0,
+          "PTS": 96.0,
+          "REB": 83.0,
+          "AST": 24.0,
           "3PM": 16.0,
-          "STL": 9.0,
-          "BLK": 10.0,
+          "STL": 10.0,
+          "BLK": 11.0,
           "TO": 7.0
         },
         "shots": {
-          "FGM": 34.0,
-          "FGA": 73.0,
+          "FGM": 35.0,
+          "FGA": 75.0,
           "FTM": 10.0,
           "FTA": 19.0
         }
       },
       {
         "id": "4895758",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
-          "PTS": 0.0,
+          "PTS": 2.0,
           "REB": 6.0,
-          "AST": 0.0,
+          "AST": 1.0,
           "3PM": 0.0,
           "STL": 2.0,
           "BLK": 2.0,
-          "TO": 2.0
+          "TO": 4.0
         },
         "shots": {
-          "FGM": 0.0,
-          "FGA": 7.0,
+          "FGM": 1.0,
+          "FGA": 11.0,
           "FTM": 0.0,
           "FTA": 0.0
         }
@@ -11310,40 +11359,40 @@
       },
       {
         "id": "4898371",
-        "gp": 1.0,
+        "gp": 2.0,
         "totals": {
-          "PTS": 6.0,
-          "REB": 2.0,
-          "AST": 2.0,
+          "PTS": 10.0,
+          "REB": 4.0,
+          "AST": 7.0,
           "3PM": 0.0,
           "STL": 0.0,
           "BLK": 0.0,
-          "TO": 1.0
+          "TO": 2.0
         },
         "shots": {
-          "FGM": 2.0,
-          "FGA": 3.0,
+          "FGM": 4.0,
+          "FGA": 8.0,
           "FTM": 2.0,
           "FTA": 2.0
         }
       },
       {
         "id": "4900671",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
-          "PTS": 345.0,
-          "REB": 73.0,
-          "AST": 77.0,
-          "3PM": 21.0,
-          "STL": 20.0,
+          "PTS": 362.0,
+          "REB": 75.0,
+          "AST": 83.0,
+          "3PM": 22.0,
+          "STL": 23.0,
           "BLK": 7.0,
           "TO": 34.0
         },
         "shots": {
-          "FGM": 137.0,
-          "FGA": 281.0,
-          "FTM": 50.0,
-          "FTA": 62.0
+          "FGM": 143.0,
+          "FGA": 294.0,
+          "FTM": 54.0,
+          "FTA": 66.0
         }
       },
       {
@@ -11386,21 +11435,21 @@
       },
       {
         "id": "4997526",
-        "gp": 13.0,
+        "gp": 14.0,
         "totals": {
-          "PTS": 76.0,
-          "REB": 31.0,
-          "AST": 30.0,
-          "3PM": 14.0,
-          "STL": 4.0,
+          "PTS": 85.0,
+          "REB": 37.0,
+          "AST": 36.0,
+          "3PM": 15.0,
+          "STL": 5.0,
           "BLK": 2.0,
-          "TO": 5.0
+          "TO": 6.0
         },
         "shots": {
-          "FGM": 28.0,
-          "FGA": 57.0,
-          "FTM": 6.0,
-          "FTA": 14.0
+          "FGM": 31.0,
+          "FGA": 66.0,
+          "FTM": 8.0,
+          "FTA": 17.0
         }
       },
       {
@@ -11424,9 +11473,9 @@
       },
       {
         "id": "4997530",
-        "gp": 1.0,
+        "gp": 2.0,
         "totals": {
-          "PTS": 0.0,
+          "PTS": 1.0,
           "REB": 1.0,
           "AST": 0.0,
           "3PM": 0.0,
@@ -11437,8 +11486,8 @@
         "shots": {
           "FGM": 0.0,
           "FGA": 1.0,
-          "FTM": 0.0,
-          "FTA": 0.0
+          "FTM": 1.0,
+          "FTA": 2.0
         }
       },
       {
@@ -11481,21 +11530,21 @@
       },
       {
         "id": "5023693",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 171.0,
-          "REB": 58.0,
-          "AST": 51.0,
-          "3PM": 29.0,
+          "PTS": 179.0,
+          "REB": 60.0,
+          "AST": 52.0,
+          "3PM": 30.0,
           "STL": 8.0,
           "BLK": 2.0,
-          "TO": 14.0
+          "TO": 15.0
         },
         "shots": {
-          "FGM": 64.0,
-          "FGA": 138.0,
-          "FTM": 14.0,
-          "FTA": 21.0
+          "FGM": 67.0,
+          "FGA": 145.0,
+          "FTM": 15.0,
+          "FTA": 22.0
         }
       },
       {
@@ -11595,9 +11644,9 @@
       },
       {
         "id": "5041953",
-        "gp": 11.0,
+        "gp": 12.0,
         "totals": {
-          "PTS": 27.0,
+          "PTS": 29.0,
           "REB": 8.0,
           "AST": 1.0,
           "3PM": 0.0,
@@ -11606,29 +11655,29 @@
           "TO": 2.0
         },
         "shots": {
-          "FGM": 12.0,
-          "FGA": 18.0,
+          "FGM": 13.0,
+          "FGA": 20.0,
           "FTM": 3.0,
-          "FTA": 3.0
+          "FTA": 5.0
         }
       },
       {
         "id": "5041955",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 383.0,
-          "REB": 100.0,
-          "AST": 88.0,
-          "3PM": 41.0,
-          "STL": 26.0,
-          "BLK": 21.0,
-          "TO": 46.0
+          "PTS": 404.0,
+          "REB": 101.0,
+          "AST": 94.0,
+          "3PM": 43.0,
+          "STL": 28.0,
+          "BLK": 22.0,
+          "TO": 47.0
         },
         "shots": {
-          "FGM": 132.0,
-          "FGA": 320.0,
-          "FTM": 78.0,
-          "FTA": 99.0
+          "FGM": 140.0,
+          "FGA": 333.0,
+          "FTM": 81.0,
+          "FTA": 102.0
         }
       },
       {
@@ -11652,15 +11701,15 @@
       },
       {
         "id": "5060631",
-        "gp": 7.0,
+        "gp": 8.0,
         "totals": {
           "PTS": 10.0,
-          "REB": 11.0,
+          "REB": 12.0,
           "AST": 6.0,
           "3PM": 0.0,
-          "STL": 4.0,
-          "BLK": 3.0,
-          "TO": 3.0
+          "STL": 5.0,
+          "BLK": 4.0,
+          "TO": 4.0
         },
         "shots": {
           "FGM": 4.0,
@@ -11804,19 +11853,19 @@
       },
       {
         "id": "5082206",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 269.0,
-          "REB": 133.0,
-          "AST": 58.0,
-          "3PM": 25.0,
+          "PTS": 276.0,
+          "REB": 136.0,
+          "AST": 63.0,
+          "3PM": 26.0,
           "STL": 20.0,
           "BLK": 4.0,
-          "TO": 33.0
+          "TO": 34.0
         },
         "shots": {
-          "FGM": 94.0,
-          "FGA": 204.0,
+          "FGM": 97.0,
+          "FGA": 217.0,
           "FTM": 56.0,
           "FTA": 75.0
         }
@@ -11899,19 +11948,19 @@
       },
       {
         "id": "5104155",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 143.0,
-          "REB": 84.0,
+          "PTS": 150.0,
+          "REB": 87.0,
           "AST": 17.0,
-          "3PM": 16.0,
-          "STL": 17.0,
-          "BLK": 20.0,
+          "3PM": 17.0,
+          "STL": 18.0,
+          "BLK": 21.0,
           "TO": 14.0
         },
         "shots": {
-          "FGM": 52.0,
-          "FGA": 117.0,
+          "FGM": 55.0,
+          "FGA": 121.0,
           "FTM": 23.0,
           "FTA": 31.0
         }
@@ -12032,19 +12081,19 @@
       },
       {
         "id": "5105623",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 245.0,
-          "REB": 172.0,
-          "AST": 28.0,
+          "PTS": 253.0,
+          "REB": 181.0,
+          "AST": 29.0,
           "3PM": 19.0,
-          "STL": 17.0,
+          "STL": 19.0,
           "BLK": 30.0,
           "TO": 28.0
         },
         "shots": {
-          "FGM": 95.0,
-          "FGA": 192.0,
+          "FGM": 99.0,
+          "FGA": 202.0,
           "FTM": 36.0,
           "FTA": 47.0
         }
@@ -12165,7 +12214,7 @@
       },
       {
         "id": "5105837",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
           "PTS": 27.0,
           "REB": 1.0,
@@ -12184,19 +12233,19 @@
       },
       {
         "id": "5105839",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 254.0,
-          "REB": 78.0,
+          "PTS": 273.0,
+          "REB": 82.0,
           "AST": 45.0,
-          "3PM": 44.0,
-          "STL": 13.0,
+          "3PM": 47.0,
+          "STL": 15.0,
           "BLK": 7.0,
-          "TO": 34.0
+          "TO": 36.0
         },
         "shots": {
-          "FGM": 95.0,
-          "FGA": 204.0,
+          "FGM": 103.0,
+          "FGA": 219.0,
           "FTM": 20.0,
           "FTA": 24.0
         }
@@ -12241,9 +12290,9 @@
       },
       {
         "id": "5105977",
-        "gp": 6.0,
+        "gp": 7.0,
         "totals": {
-          "PTS": 7.0,
+          "PTS": 9.0,
           "REB": 8.0,
           "AST": 1.0,
           "3PM": 1.0,
@@ -12252,8 +12301,8 @@
           "TO": 4.0
         },
         "shots": {
-          "FGM": 2.0,
-          "FGA": 12.0,
+          "FGM": 3.0,
+          "FGA": 13.0,
           "FTM": 2.0,
           "FTA": 4.0
         }
@@ -12279,19 +12328,19 @@
       },
       {
         "id": "5106058",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
           "PTS": 117.0,
-          "REB": 27.0,
+          "REB": 28.0,
           "AST": 19.0,
           "3PM": 27.0,
           "STL": 18.0,
           "BLK": 4.0,
-          "TO": 15.0
+          "TO": 16.0
         },
         "shots": {
           "FGM": 42.0,
-          "FGA": 106.0,
+          "FGA": 107.0,
           "FTM": 6.0,
           "FTA": 7.0
         }
@@ -12332,6 +12381,25 @@
           "FGA": 85.0,
           "FTM": 12.0,
           "FTA": 16.0
+        }
+      },
+      {
+        "id": "5106261",
+        "gp": 1.0,
+        "totals": {
+          "PTS": 0.0,
+          "REB": 1.0,
+          "AST": 0.0,
+          "3PM": 0.0,
+          "STL": 1.0,
+          "BLK": 0.0,
+          "TO": 1.0
+        },
+        "shots": {
+          "FGM": 0.0,
+          "FGA": 0.0,
+          "FTM": 0.0,
+          "FTA": 0.0
         }
       },
       {
@@ -12564,19 +12632,19 @@
       },
       {
         "id": "5142620",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 526.0,
-          "REB": 73.0,
-          "AST": 147.0,
-          "3PM": 61.0,
+          "PTS": 548.0,
+          "REB": 76.0,
+          "AST": 152.0,
+          "3PM": 63.0,
           "STL": 17.0,
-          "BLK": 4.0,
-          "TO": 73.0
+          "BLK": 6.0,
+          "TO": 75.0
         },
         "shots": {
-          "FGM": 194.0,
-          "FGA": 473.0,
+          "FGM": 204.0,
+          "FGA": 498.0,
           "FTM": 77.0,
           "FTA": 91.0
         }
@@ -12602,21 +12670,21 @@
       },
       {
         "id": "5142718",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 309.0,
-          "REB": 134.0,
-          "AST": 56.0,
-          "3PM": 19.0,
-          "STL": 20.0,
-          "BLK": 6.0,
-          "TO": 40.0
+          "PTS": 331.0,
+          "REB": 142.0,
+          "AST": 58.0,
+          "3PM": 21.0,
+          "STL": 21.0,
+          "BLK": 8.0,
+          "TO": 44.0
         },
         "shots": {
-          "FGM": 115.0,
-          "FGA": 269.0,
-          "FTM": 60.0,
-          "FTA": 83.0
+          "FGM": 122.0,
+          "FGA": 282.0,
+          "FTM": 66.0,
+          "FTA": 91.0
         }
       },
       {
@@ -12640,21 +12708,21 @@
       },
       {
         "id": "5144126",
-        "gp": 19.0,
+        "gp": 20.0,
         "totals": {
-          "PTS": 59.0,
-          "REB": 19.0,
-          "AST": 7.0,
-          "3PM": 6.0,
-          "STL": 1.0,
+          "PTS": 69.0,
+          "REB": 21.0,
+          "AST": 9.0,
+          "3PM": 7.0,
+          "STL": 4.0,
           "BLK": 1.0,
           "TO": 6.0
         },
         "shots": {
-          "FGM": 21.0,
-          "FGA": 49.0,
-          "FTM": 11.0,
-          "FTA": 15.0
+          "FGM": 25.0,
+          "FGA": 57.0,
+          "FTM": 12.0,
+          "FTA": 17.0
         }
       },
       {
@@ -12735,38 +12803,38 @@
       },
       {
         "id": "5160992",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 220.0,
-          "REB": 133.0,
-          "AST": 31.0,
+          "PTS": 222.0,
+          "REB": 138.0,
+          "AST": 33.0,
           "3PM": 25.0,
           "STL": 17.0,
           "BLK": 24.0,
-          "TO": 24.0
+          "TO": 25.0
         },
         "shots": {
-          "FGM": 84.0,
-          "FGA": 162.0,
+          "FGM": 85.0,
+          "FGA": 166.0,
           "FTM": 27.0,
           "FTA": 40.0
         }
       },
       {
         "id": "5164559",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 132.0,
+          "PTS": 134.0,
           "REB": 66.0,
-          "AST": 12.0,
+          "AST": 13.0,
           "3PM": 17.0,
           "STL": 9.0,
           "BLK": 5.0,
           "TO": 20.0
         },
         "shots": {
-          "FGM": 46.0,
-          "FGA": 116.0,
+          "FGM": 47.0,
+          "FGA": 117.0,
           "FTM": 23.0,
           "FTA": 32.0
         }
@@ -12792,21 +12860,21 @@
       },
       {
         "id": "5174563",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 398.0,
-          "REB": 102.0,
-          "AST": 99.0,
-          "3PM": 56.0,
-          "STL": 16.0,
-          "BLK": 24.0,
-          "TO": 59.0
+          "PTS": 417.0,
+          "REB": 105.0,
+          "AST": 104.0,
+          "3PM": 60.0,
+          "STL": 17.0,
+          "BLK": 25.0,
+          "TO": 61.0
         },
         "shots": {
-          "FGM": 147.0,
-          "FGA": 310.0,
-          "FTM": 48.0,
-          "FTA": 60.0
+          "FGM": 154.0,
+          "FGA": 323.0,
+          "FTM": 49.0,
+          "FTA": 62.0
         }
       },
       {
@@ -12830,21 +12898,21 @@
       },
       {
         "id": "5174983",
-        "gp": 17.0,
+        "gp": 18.0,
         "totals": {
-          "PTS": 172.0,
-          "REB": 121.0,
-          "AST": 32.0,
+          "PTS": 186.0,
+          "REB": 135.0,
+          "AST": 33.0,
           "3PM": 1.0,
-          "STL": 2.0,
+          "STL": 3.0,
           "BLK": 29.0,
-          "TO": 28.0
+          "TO": 30.0
         },
         "shots": {
-          "FGM": 76.0,
-          "FGA": 118.0,
-          "FTM": 19.0,
-          "FTA": 35.0
+          "FGM": 82.0,
+          "FGA": 131.0,
+          "FTM": 21.0,
+          "FTA": 39.0
         }
       },
       {
@@ -12925,21 +12993,21 @@
       },
       {
         "id": "5203685",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 164.0,
-          "REB": 127.0,
-          "AST": 16.0,
+          "PTS": 174.0,
+          "REB": 134.0,
+          "AST": 19.0,
           "3PM": 2.0,
           "STL": 7.0,
           "BLK": 20.0,
           "TO": 26.0
         },
         "shots": {
-          "FGM": 64.0,
-          "FGA": 103.0,
-          "FTM": 34.0,
-          "FTA": 44.0
+          "FGM": 68.0,
+          "FGA": 107.0,
+          "FTM": 36.0,
+          "FTA": 47.0
         }
       },
       {
@@ -13001,21 +13069,21 @@
       },
       {
         "id": "5214640",
-        "gp": 18.0,
+        "gp": 19.0,
         "totals": {
-          "PTS": 148.0,
-          "REB": 45.0,
+          "PTS": 157.0,
+          "REB": 46.0,
           "AST": 59.0,
-          "3PM": 17.0,
+          "3PM": 18.0,
           "STL": 13.0,
           "BLK": 1.0,
-          "TO": 29.0
+          "TO": 30.0
         },
         "shots": {
-          "FGM": 48.0,
-          "FGA": 107.0,
-          "FTM": 35.0,
-          "FTA": 42.0
+          "FGM": 49.0,
+          "FGA": 111.0,
+          "FTM": 41.0,
+          "FTA": 48.0
         }
       },
       {
@@ -13077,10 +13145,10 @@
       },
       {
         "id": "5238230",
-        "gp": 20.0,
+        "gp": 21.0,
         "totals": {
           "PTS": 173.0,
-          "REB": 36.0,
+          "REB": 37.0,
           "AST": 18.0,
           "3PM": 29.0,
           "STL": 11.0,
@@ -13089,22 +13157,22 @@
         },
         "shots": {
           "FGM": 63.0,
-          "FGA": 167.0,
+          "FGA": 171.0,
           "FTM": 18.0,
           "FTA": 20.0
         }
       },
       {
         "id": "5239561",
-        "gp": 14.0,
+        "gp": 15.0,
         "totals": {
           "PTS": 67.0,
           "REB": 22.0,
           "AST": 28.0,
           "3PM": 8.0,
-          "STL": 8.0,
+          "STL": 9.0,
           "BLK": 7.0,
-          "TO": 9.0
+          "TO": 10.0
         },
         "shots": {
           "FGM": 26.0,
@@ -13134,19 +13202,19 @@
       },
       {
         "id": "5241364",
-        "gp": 22.0,
+        "gp": 23.0,
         "totals": {
-          "PTS": 177.0,
-          "REB": 36.0,
+          "PTS": 189.0,
+          "REB": 37.0,
           "AST": 34.0,
-          "3PM": 39.0,
+          "3PM": 43.0,
           "STL": 18.0,
           "BLK": 4.0,
-          "TO": 8.0
+          "TO": 10.0
         },
         "shots": {
-          "FGM": 61.0,
-          "FGA": 135.0,
+          "FGM": 65.0,
+          "FGA": 143.0,
           "FTM": 16.0,
           "FTA": 18.0
         }
@@ -13191,21 +13259,21 @@
       },
       {
         "id": "5254165",
-        "gp": 21.0,
+        "gp": 22.0,
         "totals": {
-          "PTS": 238.0,
-          "REB": 69.0,
-          "AST": 56.0,
+          "PTS": 247.0,
+          "REB": 70.0,
+          "AST": 57.0,
           "3PM": 29.0,
           "STL": 13.0,
           "BLK": 2.0,
-          "TO": 36.0
+          "TO": 38.0
         },
         "shots": {
-          "FGM": 59.0,
-          "FGA": 173.0,
-          "FTM": 91.0,
-          "FTA": 102.0
+          "FGM": 61.0,
+          "FGA": 178.0,
+          "FTM": 96.0,
+          "FTA": 107.0
         }
       },
       {
@@ -13267,21 +13335,21 @@
       },
       {
         "id": "5279133",
-        "gp": 23.0,
+        "gp": 24.0,
         "totals": {
-          "PTS": 124.0,
-          "REB": 144.0,
-          "AST": 14.0,
+          "PTS": 132.0,
+          "REB": 153.0,
+          "AST": 15.0,
           "3PM": 0.0,
           "STL": 13.0,
-          "BLK": 35.0,
-          "TO": 13.0
+          "BLK": 36.0,
+          "TO": 15.0
         },
         "shots": {
-          "FGM": 45.0,
-          "FGA": 72.0,
-          "FTM": 34.0,
-          "FTA": 52.0
+          "FGM": 48.0,
+          "FGA": 76.0,
+          "FTM": 36.0,
+          "FTA": 54.0
         }
       },
       {
@@ -13305,19 +13373,19 @@
       },
       {
         "id": "5289900",
-        "gp": 12.0,
+        "gp": 13.0,
         "totals": {
-          "PTS": 39.0,
-          "REB": 23.0,
+          "PTS": 44.0,
+          "REB": 25.0,
           "AST": 15.0,
-          "3PM": 8.0,
-          "STL": 1.0,
-          "BLK": 4.0,
-          "TO": 4.0
+          "3PM": 9.0,
+          "STL": 2.0,
+          "BLK": 5.0,
+          "TO": 5.0
         },
         "shots": {
-          "FGM": 14.0,
-          "FGA": 34.0,
+          "FGM": 16.0,
+          "FGA": 40.0,
           "FTM": 3.0,
           "FTA": 4.0
         }
@@ -28193,7 +28261,7 @@
       "id": "401937098",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-06T23:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "CLE",
@@ -29543,7 +29611,7 @@
       "id": "401937102",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-07T02:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "DEN",
@@ -31343,7 +31411,7 @@
       "id": "401937096",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-06T20:30:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "HOU",
@@ -32413,7 +32481,7 @@
       "id": "401937100",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-07T00:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "MIN",
@@ -32903,7 +32971,7 @@
       "id": "401937101",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-07T00:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "OKC",
@@ -34173,7 +34241,7 @@
       "id": "401937097",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-06T22:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "UTA",
@@ -35163,7 +35231,7 @@
       "id": "401937099",
       "date_et": "2026-12-06",
       "tipoff_utc": "2026-12-06T23:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "season_type": 2,
       "time_confirmed": true,
       "home": "NYK",
@@ -36614,24 +36682,24 @@
     "timezone": "America/New_York",
     "quick_periods": {
       "W1": {
-        "start": "2026-12-06",
-        "end": "2026-12-06",
-        "label": "近1週 (12/06 - 12/06)"
-      },
-      "W2": {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "label": "近2週 (12/07 - 12/13)"
+        "label": "近1週 (12/07 - 12/13)"
       },
-      "W3": {
+      "W2": {
         "start": "2026-12-14",
         "end": "2026-12-20",
-        "label": "近3週 (12/14 - 12/20)"
+        "label": "近2週 (12/14 - 12/20)"
       },
-      "W4": {
+      "W3": {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "label": "近4週 (12/21 - 12/27)"
+        "label": "近3週 (12/21 - 12/27)"
+      },
+      "W4": {
+        "start": "2026-12-28",
+        "end": "2027-01-03",
+        "label": "近4週 (12/28 - 01/03)"
       }
     },
     "platforms": {
