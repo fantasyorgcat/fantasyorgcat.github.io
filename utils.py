@@ -392,6 +392,19 @@ def player_gamelog(player, year):
     return result
 
 
+RECENT_GAME_LIMIT=10
+RECENT_GAME_LOGS={}
+GAME_LOG_FIELDS=['MIN','PTS','REB','AST','FG3M','STL','BLK','FGM','FGA','FTM','FTA','TO']
+
+
+def pack_game_logs(logs):
+    """Latest games per player, newest first: [date, opponent, home, *GAME_LOG_FIELDS]; None stays unknown."""
+    packed={}
+    for pid,rows in logs.items():
+        packed[str(int(pid))]=[[str(r['date']),r.get('OPP'),bool(r.get('HOME'))]+[r.get(k) for k in GAME_LOG_FIELDS] for r in reversed(rows)]
+    return dict(fields=['date','opp','home']+GAME_LOG_FIELDS,players=packed)
+
+
 def aggregate_games(player, selected):
     n=len(selected);row={k:player[k] for k in IDENTITY};row['GP']=n
     for k in ['MIN','PTS','REB','AST','STL','BLK','FG3M']:
