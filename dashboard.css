@@ -196,3 +196,27 @@ body.dashboard-page .matchup .game-time{display:block;max-width:none;margin:1px 
  body.dashboard-page .team-section .team-games-sort::before{content:'G'}
  body.dashboard-page .team-section .team-games-sort [data-games-sort-arrow]{margin-left:1px}
 }
+/* Phone player table: compact rows and narrow number columns so more stats fit on screen. */
+body.dashboard-page .player-section{--player-compact:0}
+@media(max-width:600px){
+ body.dashboard-page .player-section{--player-compact:1;padding:8px 6px}
+ body.dashboard-page .player-section .dt-scroll :is(th,td){padding:calc(var(--table-padding) - 2px) 3px;font-size:calc(var(--table-font) - 2px);line-height:1.3}
+ body.dashboard-page .player-section .dt-scroll th{font-size:12px;padding:7px 3px}
+ body.dashboard-page .player-section .dt-scroll th span.dt-column-order{display:none}
+ body.dashboard-page .player-section .dt-scroll-body>table>tbody>tr>td:first-child{min-width:0;max-width:none;padding-left:4px}
+ body.dashboard-page .player-section .dt-scroll :is(.stat-pr,.rank-sum){font-size:calc(var(--table-font) - 4px);line-height:1.3}
+ body.dashboard-page .player-section .dt-scroll td:first-child b{font-size:calc(var(--table-font) - 1px);line-height:1.25}
+ body.dashboard-page .player-section .dt-scroll td:first-child br+span{font-size:11px}
+ body.dashboard-page .player-section .dt-scroll .pick-controls{display:inline-flex;align-items:center;gap:3px;margin:0 0 0 3px;vertical-align:middle;font-size:11px}
+ body.dashboard-page .player-section .dt-scroll .pick-controls label{min-height:0;padding:2px;gap:0;background:transparent}
+ body.dashboard-page .player-section .dt-scroll .pick-controls input{width:16px;height:16px;margin:0}
+ body.dashboard-page .player-section .dt-scroll .pick-label{display:none}
+ body.dashboard-page .player-section .dt-scroll .gamelog-toggle{min-height:0;margin:0;padding:1px 4px;gap:1px;border-radius:5px;font-size:11px;font-weight:600}
+ body.dashboard-page .player-section .dt-scroll .gamelog-toggle:after{font-size:9px}
+ body.dashboard-page .player-section .dt-scroll .gamelog-unit{display:none}
+ body.dashboard-page .player-section .gamelog{padding:4px 2px 6px;max-width:calc(100vw - 28px)}
+ body.dashboard-page .player-section .gamelog-note{font-size:11px;margin:0 0 4px}
+ body.dashboard-page .player-section .dt-scroll .gamelog-table{min-width:0;width:max-content;font-size:11px}
+ body.dashboard-page .player-section .dt-scroll .gamelog-table :is(th,td){padding:3px 4px;font-size:11px;line-height:1.25;white-space:nowrap}
+ body.dashboard-page .player-section .dt-scroll .gamelog-table td small{font-size:9px}
+}
