@@ -183,7 +183,7 @@ body.dashboard-page .team-section td{padding:5px 4px}
 body.dashboard-page .team-section td:nth-child(2){text-align:center}
 body.dashboard-page .team-section .matchup{min-width:0;max-width:112px;padding:3px 2px!important;line-height:1.25!important;font-size:13px}
 body.dashboard-page .team-section .matchup small{font-size:12px;font-weight:500;line-height:1.25}
-body.dashboard-page .matchup .game-time{display:inline-block;max-width:none;margin:0 0 0 .4em;font-size:inherit;line-height:inherit;font-weight:500;color:inherit;opacity:.8;white-space:nowrap}
+body.dashboard-page .matchup .game-time{display:block;max-width:none;margin:1px 0 0;font-size:inherit;line-height:inherit;font-weight:500;color:inherit;opacity:.8;white-space:nowrap}
 @media(max-width:600px){
  body.dashboard-page .team-section{padding:8px 6px}
  body.dashboard-page .team-section :is(th,td):first-child{width:36px;padding-left:3px;padding-right:1px}
@@ -192,7 +192,6 @@ body.dashboard-page .matchup .game-time{display:inline-block;max-width:none;marg
  body.dashboard-page .team-section td{padding:3px 1px;font-size:12px}
  body.dashboard-page .team-section .matchup{font-size:10px;padding:2px 1px!important;border-radius:3px!important;letter-spacing:-.2px;word-spacing:-.5px}
  body.dashboard-page .team-section .matchup small{font-size:10px}
- body.dashboard-page .team-section .matchup .game-time{margin-left:.25em}
  body.dashboard-page .team-section .games-label{display:none}
  body.dashboard-page .team-section .team-games-sort::before{content:'G'}
  body.dashboard-page .team-section .team-games-sort [data-games-sort-arrow]{margin-left:1px}
