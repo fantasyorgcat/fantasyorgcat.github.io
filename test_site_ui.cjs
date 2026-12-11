@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict');
-const {validPreferences,dateAt,etMidnight,daysInZone,formatTime}=require('./site_ui.js');
+const {validPreferences,dateAt,etMidnight,daysInZone,formatTime,formatClock}=require('./site_ui.js');
 assert.deepEqual(validPreferences(null),{language:'zh-Hant',timezone:'Asia/Taipei'});
 assert.deepEqual(validPreferences({language:'bad',timezone:'bad'}),{language:'zh-Hant',timezone:'Asia/Taipei'});
 assert.deepEqual(validPreferences({language:'en',timezone:'America/New_York'}),{language:'en',timezone:'America/New_York'});
@@ -17,4 +17,7 @@ assert.deepEqual(daysInZone('2026-10-20','2026-10-25','Asia/Taipei'),['2026-10-2
 assert.deepEqual(daysInZone('2026-10-20','2026-10-25','America/New_York'),['2026-10-20','2026-10-21','2026-10-22','2026-10-23','2026-10-24','2026-10-25']);
 assert.equal(dateAt('2027-01-01T02:30:00Z','America/Los_Angeles'),'2026-12-31');
 assert.equal(formatTime(null,'Asia/Taipei'),'時間待定');
+assert.equal(formatClock('2027-01-01T02:30:00Z','Asia/Taipei'),'10:30');
+assert.equal(formatClock('2026-11-02T00:30:00Z','America/New_York'),'19:30');
+assert.equal(formatClock(null,'Asia/Taipei'),'時間待定');
 console.log('Validated preferences, source UTC preservation, local dates, year boundaries, DST midnight/clock and scoring-period date spans passed');

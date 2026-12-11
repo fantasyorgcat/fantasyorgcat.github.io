@@ -134,12 +134,21 @@
   document.querySelectorAll('.team-section').forEach(section=>{
    if(!section.offsetWidth)return;
    const table=section.querySelector('table');if(!table)return;
-   table.style.width='100%';table.style.tableLayout='auto';
-   const headers=Array.from(table.tHead?.rows[0]?.cells||[]);
-   table.style.minWidth=(128+Math.max(0,headers.length-2)*100)+'px';
-   headers.forEach((h,i)=>{h.style.width=i<2?'64px':'';if(i>=2)shortDate(h);});
-   table.querySelectorAll('colgroup col').forEach((col,i)=>{col.style.width=i<2?'64px':'';col.style.minWidth='';});
-   const rows=Array.from(table.tBodies[0]?.rows||[]).slice(0,6);
+   const headers=Array.from(table.tHead?.rows[0]?.cells||[]),days=Math.max(0,headers.length-2);
+   // The compact stylesheet ships inside the daily-generated page, so keep the
+   // older wide layout until that stylesheet is present.
+   const compact=getComputedStyle(section).getPropertyValue('--schedule-compact').trim()==='1';
+   if(compact){
+    // A full week fits the section width; longer custom periods scroll sideways.
+    table.style.width='100%';table.style.tableLayout='fixed';table.style.minWidth=days>7?(100+days*60)+'px':'';
+    headers.forEach((h,i)=>{h.style.width='';if(i>=2)shortDate(h);});
+    table.querySelectorAll('colgroup col').forEach(col=>{col.style.width='';col.style.minWidth='';});
+   }else{
+    table.style.width='100%';table.style.tableLayout='auto';table.style.minWidth=(128+days*100)+'px';
+    headers.forEach((h,i)=>{h.style.width=i<2?'64px':'';if(i>=2)shortDate(h);});
+    table.querySelectorAll('colgroup col').forEach((col,i)=>{col.style.width=i<2?'64px':'';col.style.minWidth='';});
+   }
+   const rows=Array.from(table.tBodies[0]?.rows||[]).slice(0,compact?10:6);
    const scroll=section.querySelector('.schedule-scroll'),gutter=Math.max(0,scroll.offsetHeight-scroll.clientHeight-2);
    scroll.style.height=(table.tHead.getBoundingClientRect().height+rows.reduce((sum,row)=>sum+row.getBoundingClientRect().height,0)+2+gutter)+'px';
   });

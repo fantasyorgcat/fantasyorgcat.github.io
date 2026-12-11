@@ -17,7 +17,7 @@ from report_data import pack_catalog, pack_events, write_script, script_tags
 
 IDENTITY_COLUMNS = ['PLAYER_ID','PLAYER_NAME','TEAM_ID','TEAM_ABBREVIATION']
 
-def matchup_badge(opp_abbr, is_home, ratings):
+def matchup_badge(opp_abbr, is_home, ratings, extra=''):
     info=ratings.get(opp_abbr)
     label=escape(f"{'vs' if is_home else '@'} {opp_abbr}")
     if info and info.get('Estimated') and info.get('Rank') is not None:
@@ -31,21 +31,23 @@ def matchup_badge(opp_abbr, is_home, ratings):
         note=f"近10場估算防守效率資料未完整：{info['Games']}/10；暫不排名。"
     else:
         color,note,detail=utils.get_color_for_rank(None),'最近10場例行賽防守資料暫缺','—'
-    return f"<div class='matchup' style='background-color:{color};padding:4px;border-radius:4px;text-align:center;font-weight:bold' title='{escape(note,quote=True)}'>{label}<br><small>{escape(detail)}</small></div>"
+    return f"<div class='matchup' style='background-color:{color};padding:4px;border-radius:4px;text-align:center;font-weight:bold' title='{escape(note,quote=True)}'>{label}<br><small>{escape(detail)}{extra}</small></div>"
 
 
 def scheduled_matchup(row, ratings):
-    badge=matchup_badge(row['MATCHUP'].split(' ')[2],'vs.' in row['MATCHUP'],ratings)
-    if 'STATUS' not in row:return badge
+    opponent,is_home=row['MATCHUP'].split(' ')[2],'vs.' in row['MATCHUP']
+    if 'STATUS' not in row:return matchup_badge(opponent,is_home,ratings)
     labels={'scheduled':'未開賽','in_progress':'進行中','final':'已完賽','postponed':'延賽','cancelled':'取消','suspended':'暫停','delayed':'延遲','unknown':'狀態待確認'}
     stamp=row.get('TIPOFF_UTC')
     if not isinstance(stamp,str):stamp=None
     if isinstance(stamp,str) and stamp:
         from zoneinfo import ZoneInfo
         instant=datetime.fromisoformat(stamp.replace('Z','+00:00'))
-        clock=instant.astimezone(ZoneInfo('Asia/Taipei')).strftime('%m/%d %H:%M')
+        # The day column already shows the date, so the badge only carries the clock.
+        clock=instant.astimezone(ZoneInfo('Asia/Taipei')).strftime('%H:%M')
     else:clock='時間待定'
-    return badge+f"<time class='game-time' datetime='{escape(stamp or '',quote=True)}' title='{escape(labels[row['STATUS']],quote=True)}'>{escape(clock)}</time>"
+    time=f" <time class='game-time' datetime='{escape(stamp or '',quote=True)}' title='{escape(labels[row['STATUS']],quote=True)}'>{escape(clock)}</time>"
+    return matchup_badge(opponent,is_home,ratings,time)
 
 
 def schedule_event_payload(schedule, ratings):

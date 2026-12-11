@@ -171,3 +171,29 @@ body.dashboard-page .schedule-zone-note{margin:-6px 0 12px;font-size:13px;color:
 .gamelog-toggle{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:36px;padding:4px 10px;border:1px solid var(--control-line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:650;white-space:nowrap}.gamelog-toggle:after{content:'▾';font-size:11px}.gamelog-toggle.open{background:var(--accent-soft);border-color:var(--accent)}.gamelog-toggle.open:after{content:'▴'}.gamelog-toggle:hover{border-color:var(--accent)}
 table.dataTable tbody tr.gamelog-row,table.dataTable tbody tr.gamelog-row>td{background:#ebe5db!important}.gamelog{padding:6px 4px 10px;position:sticky;left:0;max-width:min(900px,calc(100vw - 80px))}.gamelog-note{margin:0 0 8px;font-size:12px;color:var(--muted)}.gamelog-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
 table.dataTable tbody .gamelog-table{width:100%;min-width:640px;font-size:13px}table.dataTable tbody .gamelog-table th{padding:7px 8px;font-size:12px;text-align:right}table.dataTable tbody .gamelog-table td{padding:6px 8px;text-align:right;min-width:0;border-bottom:1px solid #e4ddd2;background:var(--paper)}body .player-section .dt-scroll tbody .gamelog-table :is(th,td):nth-child(-n+2){text-align:left}.gamelog-table td small{display:block;font-size:11px;color:var(--muted)}.gamelog-table .gamelog-avg td{font-weight:700;background:var(--accent-soft)!important;border-bottom:0}
+/* Compact week schedule: seven days fit on a phone without sideways scrolling.
+   The game clock sits beside the strength rank; the day column already carries the date. */
+body.dashboard-page .team-section{--schedule-compact:1}
+body.dashboard-page .team-section table{table-layout:fixed}
+body.dashboard-page .team-section :is(th,td):first-child{width:60px}
+body.dashboard-page .team-section :is(th,td):nth-child(2){width:72px}
+body.dashboard-page .team-section th:nth-child(n+3){text-align:center}
+body.dashboard-page .team-section tbody tr,body.dashboard-page .team-section td{height:auto}
+body.dashboard-page .team-section td{padding:5px 4px}
+body.dashboard-page .team-section td:nth-child(2){text-align:center}
+body.dashboard-page .team-section .matchup{min-width:0;max-width:112px;padding:3px 2px!important;line-height:1.25!important;font-size:13px}
+body.dashboard-page .team-section .matchup small{font-size:12px;font-weight:500;line-height:1.25}
+body.dashboard-page .matchup .game-time{display:inline-block;max-width:none;margin:0 0 0 .4em;font-size:inherit;line-height:inherit;font-weight:500;color:inherit;opacity:.8;white-space:nowrap}
+@media(max-width:600px){
+ body.dashboard-page .team-section{padding:8px 6px}
+ body.dashboard-page .team-section :is(th,td):first-child{width:36px;padding-left:3px;padding-right:1px}
+ body.dashboard-page .team-section :is(th,td):nth-child(2){width:20px;padding-left:0;padding-right:0}
+ body.dashboard-page .team-section th{font-size:11px;padding:7px 1px}
+ body.dashboard-page .team-section td{padding:3px 1px;font-size:12px}
+ body.dashboard-page .team-section .matchup{font-size:10px;padding:2px 1px!important;border-radius:3px!important;letter-spacing:-.2px;word-spacing:-.5px}
+ body.dashboard-page .team-section .matchup small{font-size:10px}
+ body.dashboard-page .team-section .matchup .game-time{margin-left:.25em}
+ body.dashboard-page .team-section .games-label{display:none}
+ body.dashboard-page .team-section .team-games-sort::before{content:'G'}
+ body.dashboard-page .team-section .team-games-sort [data-games-sort-arrow]{margin-left:1px}
+}

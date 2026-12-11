@@ -22,7 +22,9 @@
   if(records.has(table))return;
   const header=table.tHead.rows[0].cells[1],title=header.querySelector('.dt-column-title')||header;
   const button=document.createElement('button'),arrow=document.createElement('span');
-  button.type='button';button.className='team-games-sort';button.dataset.teamGamesSort='';button.append('Games ');
+  button.type='button';button.className='team-games-sort';button.dataset.teamGamesSort='';
+  // Narrow screens show the short label so all seven day columns fit.
+  const label=document.createElement('span');label.className='games-label';label.textContent='Games';button.append(label,' ');
   arrow.dataset.gamesSortArrow='';arrow.setAttribute('aria-hidden','true');button.appendChild(arrow);title.replaceChildren(button);
   const rows=Array.from(table.tBodies[0].querySelectorAll('.team-row')),positions=new WeakMap(rows.map((row,index)=>[row,index]));
   const api=$.fn.dataTable.isDataTable(table)?$(table).DataTable():null;

@@ -300,7 +300,9 @@ function dateAt(instant,zone){const cacheKey=String(instant)+'|'+zone;if(dateCac
 function etMidnight(date){const target=Date.parse(date+'T00:00:00Z');let guess=target;for(let i=0;i<3;i++){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(guess)),v=k=>Number(parts.find(p=>p.type===k).value),offset=Date.UTC(v('year'),v('month')-1,v('day'),v('hour'),v('minute'),v('second'))-guess,next=target-offset;if(next===guess)break;guess=next;}return guess;}
 function daysInZone(start,end,zone){const a=dateAt(etMidnight(start),zone),b=dateAt(etMidnight(new Date(Date.parse(end+'T12:00Z')+86400000).toISOString().slice(0,10))-1,zone),out=[];for(let n=Date.parse(a+'T12:00Z');n<=Date.parse(b+'T12:00Z');n+=86400000)out.push(new Date(n).toISOString().slice(0,10));return out;}
 function formatTime(instant,zone,year=false){const cacheKey=String(instant)+'|'+zone+'|'+year;if(timeCache.has(cacheKey))return timeCache.get(cacheKey);if(!instant||!Number.isFinite(Date.parse(instant)))return '時間待定';const d=new Date(instant),date=dateAt(d,zone),clock=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d);const result=(year?date:date.slice(5).replace('-','/'))+' '+clock;timeCache.set(cacheKey,result);return result;}
-if(typeof module!=='undefined'&&module.exports){module.exports={validPreferences,dateAt,etMidnight,daysInZone,formatTime};return;}
+// Game times sit under a dated day column, so they show only the local clock.
+function formatClock(instant,zone){const full=formatTime(instant,zone);return /^\d{2}\/\d{2} /.test(full)?full.slice(6):full;}
+if(typeof module!=='undefined'&&module.exports){module.exports={validPreferences,dateAt,etMidnight,daysInZone,formatTime,formatClock};return;}
 let prefs=validPreferences(null),storageAvailable=true;
 try{prefs=validPreferences(JSON.parse(localStorage.getItem(key)));}catch{storageAvailable=false;}
 const originalTitle=document.title;
@@ -428,7 +430,7 @@ function processElement(node){
  for(const attr of ['title','aria-label','placeholder'])if(node.hasAttribute(attr)){
   const current=node.getAttribute(attr),old=saved[attr],source=old&&current===old.rendered?old.source:current,value=translate(source);if(current!==value)node.setAttribute(attr,value);saved[attr]={source,rendered:value};
  }
- if(node.matches('time.game-time[datetime]')){const value=translate(formatTime(node.getAttribute('datetime'),prefs.timezone));if(node.textContent!==value)node.textContent=value;}
+ if(node.matches('time.game-time[datetime]')){const value=translate(formatClock(node.getAttribute('datetime'),prefs.timezone));if(node.textContent!==value)node.textContent=value;}
 }
 function localize(rootNode){
  if(rootNode.nodeType===3){processText(rootNode);return;}
