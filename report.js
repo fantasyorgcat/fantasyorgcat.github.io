@@ -87,7 +87,42 @@ function playerTableOptions(node, suffix, pageLength = 25) {
 function escapePlayer(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function playerIdentity(p){return '<b>'+escapePlayer(p.name)+"</b> <br><span style='color:var(--muted)'>"+escapePlayer(p.team)+
     "</span><div class='pick-controls'><label><input type='checkbox' data-pick='compare' data-player-id='"+escapePlayer(p.id)+
-    "' aria-label='比較 "+escapePlayer(p.name)+"'>比較</label></div>";}
+    "' aria-label='比較 "+escapePlayer(p.name)+"'>比較</label><button type='button' class='gamelog-toggle' data-gamelog='"+escapePlayer(p.id)+
+    "' aria-expanded='false' aria-label='近10場 "+escapePlayer(p.name)+"'>近10場</button></div>";}
+
+// --- Feature: Last-10 game log under a player row ---
+var gameLogs = REPORT_DATA.logs || {fields:[],players:{}};
+function gameLogMarkup(pid){
+    var p=playerCatalog[pid],games=(gameLogs.players||{})[pid]||[];
+    if(!games.length)return "<div class='gamelog'><p class='gamelog-note'>本季尚無出賽紀錄</p></div>";
+    var f={};(gameLogs.fields||[]).forEach(function(k,i){f[k]=i;});
+    var counts=['MIN','PTS','REB','AST','FG3M','STL','BLK','TO'];
+    function cell(v){return v===null||v===undefined?'—':String(Math.round(v*10)/10);}
+    function shots(m,a){return m===null||a===null||m===undefined||a===undefined?'—':m+'/'+a+(a>0?'<small>'+(100*m/a).toFixed(1)+'%</small>':'');}
+    var rows=games.map(function(g){
+        var d=String(g[f.date]),opp=g[f.opp]?(g[f.home]?'vs ':'@ ')+escapePlayer(g[f.opp]):'—';
+        return '<tr><td>'+d.slice(5,7)+'/'+d.slice(8,10)+'</td><td>'+opp+'</td>'+counts.slice(0,7).map(function(k){return '<td>'+cell(g[f[k]])+'</td>';}).join('')+
+            '<td>'+shots(g[f.FGM],g[f.FGA])+'</td><td>'+shots(g[f.FTM],g[f.FTA])+'</td><td>'+cell(g[f.TO])+'</td></tr>';
+    }).join('');
+    function avg(k){var v=games.map(function(g){return g[f[k]];});return v.some(function(x){return x===null||x===undefined;})?'—':(v.reduce(function(a,b){return a+b;},0)/v.length).toFixed(1);}
+    function pct(m,a){var mv=games.map(function(g){return g[f[m]];}),av=games.map(function(g){return g[f[a]];});
+        if(mv.concat(av).some(function(x){return x===null||x===undefined;}))return '—';var M=mv.reduce(function(x,y){return x+y;},0),A=av.reduce(function(x,y){return x+y;},0);
+        return A>0?(100*M/A).toFixed(1)+'%':'—';}
+    var foot='<tr class="gamelog-avg"><td colspan="2">'+games.length+' 場平均</td>'+counts.slice(0,7).map(function(k){return '<td>'+avg(k)+'</td>';}).join('')+
+        '<td>'+pct('FGM','FGA')+'</td><td>'+pct('FTM','FTA')+'</td><td>'+avg('TO')+'</td></tr>';
+    return "<div class='gamelog'><p class='gamelog-note'>"+escapePlayer(p?p.name:'')+' · 本季最近 '+games.length+' 場（美東日期，新到舊；FG/FT 為命中/出手）</p>'+
+        "<div class='gamelog-scroll'><table class='gamelog-table'><thead><tr><th>日期</th><th>對手</th><th>MIN</th><th>PTS</th><th>REB</th><th>AST</th><th>3PM</th><th>STL</th><th>BLK</th><th>FG</th><th>FT</th><th>TO</th></tr></thead><tbody>"+
+        rows+'</tbody><tfoot>'+foot+'</tfoot></table></div></div>';
+}
+$(document).on('click','[data-gamelog]',function(event){
+    event.preventDefault();
+    var button=this,tr=button.closest('tr'),table=button.closest('table');
+    if(!tr||!table||!$.fn.dataTable.isDataTable(table))return;
+    var row=new $.fn.dataTable.Api(table).row(tr);
+    if(row.child.isShown()){row.child.hide();button.setAttribute('aria-expanded','false');button.classList.remove('open');return;}
+    row.child(gameLogMarkup(button.dataset.gamelog),'gamelog-row').show();
+    button.setAttribute('aria-expanded','true');button.classList.add('open');
+});
 function rankMarkup(c){return '<span class="rank-value">'+(c.value??'—')+'</span>'+(c.sum===null?'':'<small class="rank-sum">Σ PR '+c.sum.toFixed(1)+'</small>');}
 function decorateRank(td,c){td.dataset.rankValue=c.value===null?'':String(c.value);td.dataset.rankSum=c.sum===null?'':String(c.sum);
     td.title=c.sum===null?'所選項目 PR 不完整，無排名':'PR 合計 '+String(c.sum)+'；'+(window.playerRankLabel?.()||'9CAT');}

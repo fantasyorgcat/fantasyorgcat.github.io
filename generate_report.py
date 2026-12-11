@@ -376,7 +376,7 @@ def generate_html_report():
     default_period = 'Season' if not stats_dict['Season'].empty else 'LS'
     write_script('report_data.js', 'REPORT_DATA', dict(version=1, generated_at=generated_at,
         catalog=pack_catalog(comparison_catalog), events=pack_events(events_payload), weeks=season_payload,
-        platforms=platform_periods, quick=quick_periods,
+        platforms=platform_periods, quick=quick_periods, logs=utils.pack_game_logs(utils.RECENT_GAME_LOGS),
         meta=dict(season=metadata['season'],lastSeason=metadata['last_season'],defaultPeriod=default_period.lower())))
 
     html_template = f"""

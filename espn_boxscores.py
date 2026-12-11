@@ -46,8 +46,10 @@ def summary_rows(eid, day, year, teams):
     if len(sides)!=2 or {int(s['team']['id']) for s in sides}!={int(c['id']) for c in competition['competitors']}:
         raise ValueError(f'ESPN boxscore teams incomplete: {eid}')
     rows=[];seen=set();bad=0;total=0
+    sites={int(c['id']):c.get('homeAway') for c in competition['competitors']}
     for side in sides:
         tid=int(side['team']['id'])
+        opp=next(x for x in sites if x!=tid)
         if tid not in teams:raise ValueError(f'Unknown ESPN boxscore team: {eid}')
         for group in side['statistics']:
             keys=group['keys']
@@ -65,7 +67,8 @@ def summary_rows(eid, day, year, teams):
                     raw=dict(zip(keys,player.get('stats',[])))
                     if len(keys)!=len(player.get('stats',[])):
                         utils.source_warning('boxscore',f'{eid}/{pid}','ESPN player stats incomplete; absent values unknown')
-                    row=dict(PLAYER_ID=pid,PLAYER_NAME=name,TEAM_ID=tid,TEAM_ABBREVIATION=teams[tid],date=day,event_id=eid)
+                    row=dict(PLAYER_ID=pid,PLAYER_NAME=name,TEAM_ID=tid,TEAM_ABBREVIATION=teams[tid],date=day,event_id=eid,
+                        OPP=teams.get(opp),HOME=sites[tid]=='home')
                     row['MIN']=utils.parse_minutes(raw.get('minutes'),'boxscore',f'{eid}/{pid}')
                     for key,name in [('PTS','points'),('REB','rebounds'),('AST','assists'),('STL','steals'),('BLK','blocks'),('TO','turnovers')]:
                         if name=='rebounds' and name not in raw:name='totalRebounds'
@@ -102,6 +105,7 @@ def current_stats(year):
     for game in games:
         for row in game:
             pid=row['PLAYER_ID'];players[pid]=row;logs.setdefault(pid,[]).append(row)
+    utils.RECENT_GAME_LOGS={pid:sorted(rows,key=lambda r:(r['date'],r['event_id']))[-utils.RECENT_GAME_LIMIT:] for pid,rows in logs.items()}
     season=pd.DataFrame([utils.aggregate_games(players[pid],logs[pid]) for pid in sorted(players)],columns=utils.COLUMNS)
     recent=utils.recent_stats(season,year,game_logs=logs)
     dates=list(events.values())
