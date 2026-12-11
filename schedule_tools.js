@@ -111,6 +111,13 @@
    if(eligible(e))row.games++;
    const day=window.SiteUI?SiteUI.eventDay(e):e.date_et,i=dayList.indexOf(day);if(i>=0)row.days[i]+=e[side+'_html'];byTeam.set(team,row);
   }
+  // Shifting a New York scoring week into another time zone adds one local day
+  // at an edge that never has a game (e.g. Taipei Monday). Drop that empty day
+  // so a seven-day week stays seven columns.
+  if(dayList.length>dates(start,end).length&&byTeam.size){
+   const used=i=>Array.from(byTeam.values()).some(r=>r.days[i]),drop=!used(0)?0:!used(dayList.length-1)?dayList.length-1:-1;
+   if(drop>=0){dayList.splice(drop,1);for(const r of byTeam.values())r.days.splice(drop,1);}
+  }
   const sourceKey=activeWeek,old=tables[targetKey],source=tables[sourceKey];
   const state=viewState[sourceKey]||viewState[targetKey]||{period:playerToolsMeta.defaultPeriod,mode:'avg'},search=source?source.search():'',chosen=teamSelection[sourceKey];
   const pageLength=source?source.page.len():25;

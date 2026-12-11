@@ -82,7 +82,7 @@ class Schedule(unittest.TestCase):
         payload=schedule_event_payload(frame,{})
         self.assertEqual(len(payload),1);self.assertEqual(payload[0]['date_et'],'2026-12-31')
         self.assertEqual(payload[0]['season_type'],2)
-        self.assertIn("datetime='2027-01-01T02:30:00Z'",payload[0]['home_html']);self.assertIn('01/01 10:30',payload[0]['home_html'])
+        self.assertIn("datetime='2027-01-01T02:30:00Z'",payload[0]['home_html']);self.assertIn('>10:30</time></small></div>',payload[0]['home_html']);self.assertNotIn('01/01',payload[0]['home_html'])
 
     def test_dst_changes_clock_without_changing_eastern_date(self):
         for stamp,et in [('2026-10-31T23:30:00Z','10/31 19:30'),('2026-11-02T00:30:00Z','11/01 19:30')]:
