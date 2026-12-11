@@ -70,7 +70,8 @@ with sync_playwright() as p:
   page.reload(wait_until='load');page.wait_for_function('document.querySelectorAll(".table-toolbar").length>=1')
   assert section.locator('[data-display-setting="schedule"]').is_checked()
   assert section.locator('[data-display-setting="font"]').input_value()=='16'
-  assert page.evaluate("getComputedStyle(document.querySelector('#playerTableWCustom tbody td')).fontSize")=='16px'
+  # Phones use the compact grid: the same setting, drawn 2px smaller.
+  assert page.evaluate("getComputedStyle(document.querySelector('#playerTableWCustom tbody td')).fontSize")==('16px' if width>600 else '14px')
   display=section.locator('.table-options').nth(1);display.locator('summary').click();display.get_by_role('button',name='恢復預設外觀').click()
   assert not section.locator('[data-display-setting="schedule"]').is_checked()
   assert page.evaluate("localStorage.getItem('fantasyorgcat:preserve-roster-test')")=='unchanged'
@@ -83,6 +84,9 @@ with sync_playwright() as p:
  display=page.locator('#WeekCustom .table-options').nth(1);display.locator('summary').click();display.locator('[data-display-setting="font"]').evaluate('(e)=>{e.value=16;e.dispatchEvent(new Event("input",{bubbles:true}));}')
  assert '無法儲存' in display.locator('[data-display-status]').inner_text();assert not errors,errors
  context.close();browser.close()
-assert all(r['geometry']['cols']==results[0]['geometry']['cols'] for r in results), 'Columns must stay fixed across viewport sizes'
+desktop=[r for r in results if r['width']>600];phone=[r for r in results if r['width']<=600]
+assert all(r['geometry']['cols']==desktop[0]['geometry']['cols'] for r in desktop), 'Desktop columns must stay fixed across viewport sizes'
+assert all(r['geometry']['cols']==phone[0]['geometry']['cols'] for r in phone), 'Phone columns must stay fixed across viewport sizes'
+assert phone[0]['geometry']['cols'][0]<desktop[0]['geometry']['cols'][0] and sum(phone[0]['geometry']['cols'][:6])<=390, 'Phones show the player and at least four stat columns'
 (OUT/'browser-results.json').write_text(json.dumps({'results':results,'storage_blocked':True},indent=2,ensure_ascii=False))
 print(json.dumps(results,ensure_ascii=False))

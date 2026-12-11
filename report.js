@@ -87,8 +87,8 @@ function playerTableOptions(node, suffix, pageLength = 25) {
 function escapePlayer(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function playerIdentity(p){return '<b>'+escapePlayer(p.name)+"</b> <br><span style='color:var(--muted)'>"+escapePlayer(p.team)+
     "</span><div class='pick-controls'><label><input type='checkbox' data-pick='compare' data-player-id='"+escapePlayer(p.id)+
-    "' aria-label='比較 "+escapePlayer(p.name)+"'>比較</label><button type='button' class='gamelog-toggle' data-gamelog='"+escapePlayer(p.id)+
-    "' aria-expanded='false' aria-label='近10場 "+escapePlayer(p.name)+"'>近10場</button></div>";}
+    "' aria-label='比較 "+escapePlayer(p.name)+"'><span class='pick-label'>比較</span></label><button type='button' class='gamelog-toggle' data-gamelog='"+escapePlayer(p.id)+
+    "' aria-expanded='false' aria-label='近10場 "+escapePlayer(p.name)+"'>近10<span class='gamelog-unit'>場</span></button></div>";}
 
 // --- Feature: Last-10 game log under a player row ---
 var gameLogs = REPORT_DATA.logs || {fields:[],players:{}};

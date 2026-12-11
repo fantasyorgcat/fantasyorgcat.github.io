@@ -121,8 +121,11 @@
   const container=table.table().container();if(!container.offsetWidth||sized.has(container))return;sized.add(container);
   try{
    const visible=table.columns().indexes().toArray().filter(i=>table.column(i).visible());
-   const available=container.clientWidth-2,rankWidth=Math.ceil(prefs.font*7),numberWidth=Math.ceil(prefs.font*6.25);
-   const widths=visible.map(i=>{const h=table.column(i).header();if(h.hasAttribute('data-schedule-day')){shortDate(h);return prefs.dayWidth;}return i===0?160:i===2?64:h.textContent.trim()==='Rank'?rankWidth:numberWidth;});
+   const section=container.closest('.player-section'),compact=!!section&&getComputedStyle(section).getPropertyValue('--player-compact').trim()==='1';
+   // Phones get a compact grid: the same font setting, 2px smaller, and columns sized to the numbers.
+   const font=compact?prefs.font-2:prefs.font,available=container.clientWidth-2;
+   const rankWidth=Math.ceil(font*(compact?5.25:7)),numberWidth=Math.ceil(font*(compact?3.85:6.25)),nameWidth=compact?Math.ceil(font*9):160,gamesWidth=compact?Math.ceil(font*3.25):64;
+   const widths=visible.map(i=>{const h=table.column(i).header();if(h.hasAttribute('data-schedule-day')){shortDate(h);return prefs.dayWidth;}return i===0?nameWidth:i===2?gamesWidth:h.textContent.trim()==='Rank'?rankWidth:numberWidth;});
    const width=widths.reduce((a,b)=>a+b,0);
    const frame=container.querySelector('.dt-scroll');frame.style.width=Math.min(width+2,container.clientWidth)+'px';frame.style.maxWidth='100%';
    container.querySelectorAll('.dt-scroll table').forEach(t=>{t.style.setProperty('width',width+'px','important');t.style.tableLayout='fixed';t.style.margin='0';const cols=t.querySelectorAll('colgroup col');cols.forEach((col,i)=>{col.style.setProperty('width',widths[i]+'px','important');col.style.setProperty('min-width',widths[i]+'px','important');});});
